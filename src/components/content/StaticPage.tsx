@@ -8,7 +8,7 @@ import { Prose } from './Prose';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { breadcrumbs, graph } from '@/lib/seo/jsonld';
 import { buildMetadata } from '@/lib/seo/metadata';
-import { SITE } from '@/lib/site';
+import { SITE, pageUpdated } from '@/lib/site';
 import {
   STATIC_PAGES,
   STATIC_PAGE_DESCRIPTIONS,
@@ -53,7 +53,9 @@ export async function StaticPage({ locale, id }: { locale: Locale; id: StaticPag
         <h1 className="mt-6 text-3xl font-semibold sm:text-[2.5rem] sm:leading-tight">{title}</h1>
         <p className="mt-2 text-sm text-subtle">
           {tc('lastUpdated', {
-            date: format.dateTime(new Date(SITE.policiesUpdated), { dateStyle: 'long' }),
+            date: format.dateTime(new Date(pageUpdated(STATIC_PAGE_PATHS[id])), {
+              dateStyle: 'long',
+            }),
           })}
         </p>
         <Prose className="mt-8">

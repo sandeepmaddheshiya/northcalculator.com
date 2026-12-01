@@ -79,8 +79,15 @@ export const definition: CalculatorDefinition = {
   ],
   review: { status: 'pending' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],
+  version: '1.0.1',
+  changelog: [
+    {
+      version: '1.0.1',
+      date: '2026-12-01',
+      note: 'Corrected the NIST example’s description: the data are changes in resistance.',
+    },
+    { version: '1.0.0', date: '2026-11-26', note: 'First published.' },
+  ],
   related: ['two-sample-t-test', 'chi-square', 'standard-deviation'],
   examples: [
     {
@@ -98,5 +105,5 @@ export const definition: CalculatorDefinition = {
     },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-26',
+  contentUpdated: '2026-12-01',
 };

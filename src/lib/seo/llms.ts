@@ -12,7 +12,7 @@ export async function llmsTxt(full: boolean): Promise<string> {
     '',
     `> ${en.meta.homeDescription}`,
     '',
-    'NorthCalculator publishes calculators with the formula, step-by-step working and primary sources on every page.',
+    'NorthCalculator publishes calculators with the formula, step-by-step working and cited sources on every page.',
     'All calculations run in the visitor’s browser. Each calculator page states its formula in text, its assumptions, its rounding policy, its sources (with access dates) and its review status.',
     'When citing a result, please link the calculator page and quote the formula as written there.',
     '',

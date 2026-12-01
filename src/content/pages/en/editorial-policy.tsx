@@ -14,8 +14,8 @@ export default function EditorialPolicy() {
       <h2>Writing standards</h2>
       <ul>
         <li>Plain, precise language. Specific numbers instead of vague adjectives.</li>
-        <li>No filler, no keyword stuffing, and no copy reused across calculators.</li>
-        <li>Health pages state who a formula was validated on and who it does not suit.</li>
+        <li>No filler, no keyword stuffing, and an automated check for near-duplicate text.</li>
+        <li>Health pages explain the main limits of the formulas they use.</li>
         <li>
           Finance pages state what is excluded (fees, taxes, rate changes) and never recommend
           specific products.
@@ -23,9 +23,11 @@ export default function EditorialPolicy() {
       </ul>
       <h2>Use of AI tools</h2>
       <p>
-        AI tools may help draft explanatory text. Every fact in a draft is checked against the cited
-        source by a person, generic wording is rewritten, and the reviewer is credited on the page.
-        Calculations are never produced by AI: they come from deterministic, tested code.
+        AI tools help write this site’s explanations, its code and its tests, including the
+        calculators themselves. Pages are published after automated checks and before a person has
+        reviewed them, and they say “review pending” until that happens. When a person has reviewed
+        a page, it names the reviewer and the date. No AI model runs when you use a calculator:
+        results come from fixed, tested code in your browser.
       </p>
       <h2>Independence</h2>
       <p>
@@ -36,9 +38,9 @@ export default function EditorialPolicy() {
       <h2>Corrections</h2>
       <p>
         If you find an error, please report it through the <Link href="/contact">contact page</Link>
-        . Confirmed errors are fixed promptly, the calculator’s version number is increased, and the
-        change is recorded in its changelog with the date. Significant corrections are noted on the
-        page itself.
+        . When an error that affects a result or a stated fact is confirmed, we fix it, increase the
+        calculator’s version number and record the change with its date in the changelog on that
+        page.
       </p>
       <h2>Responsibility</h2>
       <p>

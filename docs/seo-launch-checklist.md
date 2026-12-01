@@ -7,7 +7,7 @@ Run through this list when the site first goes live on the production domain, an
 - [ ] `NEXT_PUBLIC_SITE_URL=https://northcalculator.com` is set in the Cloudflare Pages production environment (see `.env.example`).
 - [ ] `pnpm build` passes locally and in CI, including `check:bundle`, `e2e` and `lhci`.
 - [ ] `pnpm check:links` reports 0 broken source links.
-- [ ] Every calculator still shows "editorial review pending" unless you have reviewed it (ADR-011). Update `review` in its `definition.ts` after reviewing.
+- [ ] Every calculator still shows "review pending" unless you have reviewed it (ADR-011). Update `review` in its `definition.ts` after reviewing.
 
 ## 2. Right after the first deploy
 

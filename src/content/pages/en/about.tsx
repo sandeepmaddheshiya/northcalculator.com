@@ -13,10 +13,9 @@ export default function About() {
       <h2>Why it exists</h2>
       <p>
         Most calculator sites give you a number and nothing else. When the number decides something
-        real, such as a loan you can afford or a dose of exercise your heart can take, you deserve
-        to see the working and judge it for yourself. NorthCalculator is designed around that idea.
-        The calculator comes first on every page, results update as you type, and the explanation
-        sits right underneath.
+        real, such as a loan you can afford, you deserve to see the working and judge it for
+        yourself. NorthCalculator is designed around that idea. The calculator comes first on every
+        page, results update as you type, and the explanation sits right underneath.
       </p>
       <h2>Who runs it</h2>
       <p>
@@ -24,15 +23,20 @@ export default function About() {
         <a href={SITE.operator.url} rel="author">
           {SITE.operator.name}
         </a>
-        , who writes the code, checks each formula against its source and reviews every page before
-        marking it as reviewed. Pages that have not been reviewed yet say so plainly.
+        .
+      </p>
+      <p>
+        The code, calculators and explanations are written with extensive help from AI tools, and
+        results are checked with automated tests. Review by a person happens one page at a time,
+        after publication, and each calculator page states its own status. Most have not been
+        reviewed by a person yet; those pages say “review pending”.
       </p>
       <h2>What we promise</h2>
       <ul>
         <li>Calculations run in your browser. Your inputs are never sent to us.</li>
         <li>No account, no pop-ups and no tracking cookies.</li>
         <li>
-          Every formula cites a primary or authoritative source, with the date it was checked.
+          Every calculator lists the sources for its formulas, with the date each was accessed.
         </li>
         <li>Mistakes are corrected openly. Each calculator has a version history.</li>
       </ul>

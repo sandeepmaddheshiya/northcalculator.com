@@ -1,7 +1,7 @@
 import { LIVE_LOCALE_CODES } from '@/i18n/locales';
 import { calculatorsFor, categoriesFor } from '@/calculators/registry';
 import { getCategory } from '@/calculators/categories';
-import { SITE, absoluteUrl } from '@/lib/site';
+import { SITE, absoluteUrl, pageUpdated } from '@/lib/site';
 
 export interface SitemapEntry {
   path: string;
@@ -32,7 +32,7 @@ export function sitemapFiles(): { file: string; locale: string; category?: strin
 
 export function entriesFor(locale: string, category?: string): SitemapEntry[] {
   if (!category) {
-    return STATIC_PAGES.map((p) => ({ path: `/${locale}${p}`, lastmod: SITE.policiesUpdated }));
+    return STATIC_PAGES.map((p) => ({ path: `/${locale}${p}`, lastmod: pageUpdated(p) }));
   }
   const cat = categoriesFor(locale).find((c) => c.key === category);
   if (!cat) return [];

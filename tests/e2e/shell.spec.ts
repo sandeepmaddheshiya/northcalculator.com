@@ -84,7 +84,7 @@ test('primary content is in the server HTML (works without JavaScript)', async (
   const page = await ctx.newPage();
   await page.goto('/en/methodology');
   await expect(page.locator('h1')).toHaveText('Methodology');
-  await expect(page.getByText('Formulas come from primary sources')).toBeVisible();
+  await expect(page.getByText('Formulas come from published sources')).toBeVisible();
   await ctx.close();
 });
 
