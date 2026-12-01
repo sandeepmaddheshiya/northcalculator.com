@@ -104,7 +104,7 @@ export const definition: CalculatorDefinition = {
         'Unequal- and equal-variance T, pooled sp, Welch–Satterthwaite ν; AUTO83B: n 249, mean 20.14458, s 6.41470 vs n 79, mean 30.48101, s 6.10771 → sp 6.34260, T = −12.62059, ν = 326, t(0.975, 326) = 1.9673, t(0.95, 326) = 1.6495, reject',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

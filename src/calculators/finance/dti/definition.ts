@@ -75,7 +75,7 @@ export const definition: CalculatorDefinition = {
         'manually underwritten: maximum total DTI 36% of stable monthly income, up to 45% with credit score and reserve requirements; Desktop Underwriter: maximum 50%',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

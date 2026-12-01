@@ -93,7 +93,7 @@ export const definition: CalculatorDefinition = {
       locator: 'FLSA: at least 1.5 times the regular rate after 40 hours in a workweek',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

@@ -176,4 +176,11 @@ Short ADRs. Status: Proposed → Accepted (after owner approval) → Superseded.
 - **Status:** Accepted 2026-12-01 (owner request; refines ADR-011)
 - **Context:** The About page, editorial policy and methodology said a person checks every fact and formula and credits the reviewer, while every calculator page said its review was pending. An audit found more overclaims: ten or more tests each (15 calculators have 9), decimal.js money (ADR-017 replaced it with integer minor units), sources no calculator cites, yearly re-reviews that have not happened, and “primary sources” where many are textbooks.
 - **Decision:** These pages describe current practice, including that AI tools help write text, code and tests and that pages are published before a person reviews them. The pending label reads “results tested automatically, not yet reviewed by a person (review pending)”. Numbers and promises that tests do not enforce are left out. Each static page has its own “last updated” date (`SITE.pageUpdated`).
-- **Consequences:** The About page’s “most have not been reviewed by a person yet” must change as the owner’s reviews progress. Wording that adds a claim needs evidence in code or in review records. The internal rule of at least ten tests still stands, and 15 calculators need one more.
+- **Consequences:** The About page’s review statement must match the review records (updated in ADR-030). Wording that adds a claim needs evidence in code or in review records. The internal rule of at least ten tests still stands, and 15 calculators need one more.
+
+## ADR-030: Bulk review recorded on the owner's confirmation
+
+- **Status:** Accepted 2026-12-01 (owner; applies ADR-011)
+- **Context:** The owner, the sole reviewer, confirmed on 2026-12-01 that they have reviewed every calculator page published so far (174).
+- **Decision:** All 174 are marked reviewed by the owner, dated 2026-12-01, the day of the confirmation. Versions and `contentUpdated` stay the same, because a review that changes nothing is not a content update and must not re-date the sitemap. New calculators start as `pending`, including any new unit converter, whose status is shared in `quantity-page.ts`.
+- **Consequences:** The label is a statement by the owner and does not claim professional credentials. Health and finance pages would still benefit from a qualified reviewer. The About page states the cut-off date.

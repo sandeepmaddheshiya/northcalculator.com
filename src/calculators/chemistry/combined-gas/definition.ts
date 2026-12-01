@@ -92,7 +92,7 @@ export const definition: CalculatorDefinition = {
         'P₁V₁/T₁ = P₂V₂/T₂; Example 9.10: 13.2 L at 153 atm, 300 K → 3.13 atm, 310 K gives 667 L; check: 0.250 L at 27 °C, 0.850 atm → 0 °C, 1.00 atm gives 0.193 L',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

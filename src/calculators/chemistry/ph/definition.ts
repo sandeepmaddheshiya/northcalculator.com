@@ -68,7 +68,7 @@ export const definition: CalculatorDefinition = {
         'Example 14.9.2: 2.5 × 10⁻¹¹ M → pH 10.60; Example 14.9.3: pH 12.6 → 2.5 × 10⁻¹³ M; Example 14.9.4: pH 4.42 → pOH 9.58; below 7 acidic, above 7 basic',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

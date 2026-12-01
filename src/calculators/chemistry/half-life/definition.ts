@@ -100,7 +100,7 @@ export const definition: CalculatorDefinition = {
         'N = N₀e^(−λt) (Eq. 31.36), λ = 0.693 ÷ t½ (Eq. 31.37); Example 31.4: 92% of carbon-14 left, t½ = 5730 y → 690 y',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

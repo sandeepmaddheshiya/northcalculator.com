@@ -112,7 +112,7 @@ export const definition: CalculatorDefinition = {
         'q = Cε(1 − e^(−t/τ)), I = (ε/R)e^(−t/τ); Example 10.8: 101 Ω × 50 mF = 5.05 s, reaching 80 V of 100 V at 8.13 s; Example 10.9: 10.00 kΩ, 10.00 mF, 10 V of 12 V → 179.18 s',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

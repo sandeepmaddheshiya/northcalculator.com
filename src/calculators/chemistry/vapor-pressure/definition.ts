@@ -128,7 +128,7 @@ export const definition: CalculatorDefinition = {
         'ln(P₁/P₂) = (ΔH_vap/R)(1/T₂ − 1/T₁); Example 1: water, 1.0 atm at 373 K, 40.7 kJ/mol → 0.697 atm at 363 K, 1.409 atm at 383 K; Example 2: ice, 2.965 torr at 268 K and 4.560 torr at 273 K → ΔH_sub 52,370 J/mol; Example 3: ethanol, 150 torr at 40 °C, boils at 78 °C → 39.0 kJ/mol',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

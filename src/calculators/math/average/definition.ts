@@ -58,7 +58,7 @@ export const definition: CalculatorDefinition = {
       locator: 'sample (n − 1) and population standard deviation; Example 2.32',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

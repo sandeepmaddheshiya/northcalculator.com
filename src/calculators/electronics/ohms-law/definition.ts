@@ -74,7 +74,7 @@ export const definition: CalculatorDefinition = {
         'V = IR (§9.4, Eq. 9.11), Example 9.8: 9.00 V at 3.00 mA → 3.00 kΩ; P = IV = I²R = V²/R (Eq. 9.12–9.13), Example 9.9: 20.00 A × 115 V = 2300 W, 666.67 W at 20.00 A → 1.67 Ω',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

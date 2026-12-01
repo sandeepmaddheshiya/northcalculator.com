@@ -68,7 +68,7 @@ export const definition: CalculatorDefinition = {
         'f_o = f_s (v ± v_o)/(v ∓ v_s), top signs for approaching (Eq. 17.20, Table 17.4); Example 17.8: 167 Hz and 136 Hz; the engineer on the train hears 150 Hz',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

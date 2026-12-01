@@ -52,7 +52,7 @@ export const definition: CalculatorDefinition = {
         'expected value = Σ value × probability; Example 7.37: one die → 3.5, sum of two dice → 7, a Rummy card → 95/13 ≈ 7.3; win $10 on a six, else lose $1 → about $0.83',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

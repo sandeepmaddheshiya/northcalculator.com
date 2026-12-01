@@ -116,7 +116,7 @@ export const definition: CalculatorDefinition = {
         'mile per hour = 0.44704 m/s; kilometer per hour = 0.2777778 m/s (1/3.6); standard acceleration of gravity gₙ = 9.80665 m/s²',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

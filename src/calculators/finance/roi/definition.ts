@@ -73,7 +73,7 @@ export const definition: CalculatorDefinition = {
       locator: 'compound growth: value × (1 + rate)^years, used here to annualize the return',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

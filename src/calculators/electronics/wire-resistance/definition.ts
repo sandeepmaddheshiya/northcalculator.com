@@ -153,7 +153,7 @@ export const definition: CalculatorDefinition = {
         'R = ρL/A (Eq. 20.18), R = R₀(1 + αΔT) (Eq. 20.24); Table 20.1 (copper listed as 1.72 × 10⁻⁸ Ω·m); Example 20.5: tungsten filament, 0.350 Ω, 4.00 cm → A 6.40 × 10⁻⁹ m², D 9.0 × 10⁻⁵ m; Example 20.6: ΔT 2830 °C, α 4.5 × 10⁻³/°C → 4.8 Ω',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

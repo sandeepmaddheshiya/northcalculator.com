@@ -110,7 +110,7 @@ export const definition: CalculatorDefinition = {
         'abstract: tailored to adults 19–59; 1,114 activities with measured or estimated MET values',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

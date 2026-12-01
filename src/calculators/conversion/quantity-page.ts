@@ -56,7 +56,8 @@ export function quantityDefinition(opts: {
       { id: 'exact', labelKey: 'out.exact', format: 'text' },
     ],
     sources: UNIT_SOURCES,
-    review: { status: 'pending' },
+    // Covers the twelve converters published by this date; a later one must start as pending (ADR-011).
+    review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
     draftedWith: 'ai-assisted',
     version: '1.0.0',
     changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

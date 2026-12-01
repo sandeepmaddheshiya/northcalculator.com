@@ -186,7 +186,7 @@ export const definition: CalculatorDefinition = {
         'ΔT_b = k_b · m · i, ΔT_f = k_f · m · i; i = 2 for NaCl, 3 for CaCl₂; antifreeze: ΔT_f 2.64 °C with k_f 1.86 → 1.42 m; 10.0 g NaCl (58.45) in 100.0 g water, k_b 0.52, i = 2 → 1.71 m, ΔT_b 1.78 °C, 101.78 °C',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

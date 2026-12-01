@@ -128,7 +128,7 @@ export const definition: CalculatorDefinition = {
         'mile (international) = 1.609344 km; gallon (US) = 3.785411784 L; gallon (UK) = 4.54609 L',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

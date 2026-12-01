@@ -130,7 +130,7 @@ export const definition: CalculatorDefinition = {
         'Example 12.15: a₁ 3, d 6 → a₁₅ 87; Example 12.16: a₇ = 10, d −2 → a₁₂ 0; Example 12.17: a₅ = 19, a₁₁ = 37; Example 12.18: 8, 13, 18, … → a₃₀ 153, S₃₀ 2,415; Example 12.23: 64, r ½ → a₁₄ 1/128; Example 12.24: 3, 6, 12, … → a₁₂ 6,144; Example 12.25: 7, 14, … → S₂₀ 7,340,025; Example 12.27: 54 + 18 + 6 + … → 81',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-12-01', note: 'First published.' }],

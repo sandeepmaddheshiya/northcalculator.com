@@ -98,7 +98,7 @@ export const definition: CalculatorDefinition = {
         'Example 9.10: 100 W and 20 W bulbs, 3 h a day for 365 days at $0.10/kWh → 109.5 kWh and 21.90 kWh, $10.95 and $2.19',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

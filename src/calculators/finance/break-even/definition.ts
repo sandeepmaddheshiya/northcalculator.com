@@ -88,7 +88,7 @@ export const definition: CalculatorDefinition = {
         'contribution margin per unit = price − variable cost; Blue Jay: $100 − $20 = $80, ratio 80%',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

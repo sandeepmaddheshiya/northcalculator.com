@@ -81,7 +81,7 @@ export const definition: CalculatorDefinition = {
         'Example 8.7.1: 14.9 g O₂ of a theoretical 15.7 g → 94.9%; yields above 100% mean an impure product',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

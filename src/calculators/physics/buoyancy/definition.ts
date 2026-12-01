@@ -114,7 +114,7 @@ export const definition: CalculatorDefinition = {
         'F_B = w_fl; fraction submerged = ρ_obj/ρ_fl; Example 14.4: 97.0% submerged in fresh water → 970 kg/m³',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

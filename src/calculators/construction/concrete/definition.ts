@@ -111,7 +111,7 @@ export const definition: CalculatorDefinition = {
       locator: 'foot = 0.3048 m; cubic foot = 0.028316846592 m³; cubic yard = 0.764554857984 m³',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

@@ -69,7 +69,7 @@ export const definition: CalculatorDefinition = {
         'Certified values: 10000001, 10000003, 10000002 → sample mean 10000002 and sample standard deviation 1 (exact, denominator n − 1); a test of numerical accuracy for large values that differ only in the last digit',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

@@ -27,9 +27,9 @@ export default function About() {
       </p>
       <p>
         The code, calculators and explanations are written with extensive help from AI tools, and
-        results are checked with automated tests. Review by a person happens one page at a time,
-        after publication, and each calculator page states its own status. Most have not been
-        reviewed by a person yet; those pages say “review pending”.
+        results are checked with automated tests. {SITE.operator.name} has reviewed every calculator
+        page published up to December 1, 2026. Pages added later say “review pending” until they
+        have been reviewed.
       </p>
       <h2>What we promise</h2>
       <ul>

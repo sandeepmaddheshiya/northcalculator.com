@@ -100,7 +100,7 @@ export const definition: CalculatorDefinition = {
         'future value of an ordinary annuity, FV = pmt × ((1 + r/n)^(nt) − 1) ÷ (r/n); solved here for pmt',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

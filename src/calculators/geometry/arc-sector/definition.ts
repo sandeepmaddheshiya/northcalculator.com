@@ -67,7 +67,7 @@ export const definition: CalculatorDefinition = {
         's = rθ (Eq. 4.4; Example 4.3: r = 2 cm, θ = 1.2 → 2.4 cm); A = ½r²θ = ½rs; segment ½r²(θ − sin θ); Example 4.9: 117°, r = 3.5 m → 12.51 m²; Example 4.10: s = 6, r = 9 → 27; Example 4.12: r = 2, θ = 1.696 → 1.408',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

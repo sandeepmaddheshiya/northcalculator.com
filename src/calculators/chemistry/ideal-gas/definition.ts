@@ -84,7 +84,7 @@ export const definition: CalculatorDefinition = {
         'atmosphere = 101.325 kPa; bar = 100 kPa; torr = 101.325/760 kPa; psi = 6.894757 kPa',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

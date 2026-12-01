@@ -80,7 +80,7 @@ export const definition: CalculatorDefinition = {
         'R_S = Σ Rᵢ (Eq. 10.2), R_P = (Σ 1/Rᵢ)⁻¹ (Eq. 10.3); Example 10.2: four 20 Ω and one 10 Ω in series → 90 Ω, 0.1 A at 9 V; Example 10.3: 1.00, 2.00, 2.00 Ω in parallel → 0.50 Ω, 6.00 A at 3.00 V, 18.00 W',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

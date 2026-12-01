@@ -144,7 +144,7 @@ export const definition: CalculatorDefinition = {
         't_c = (x̄_d − μ_d)/(s_d/√n); Example 10.9: 20 employees, x̄_d 3.5, s_d 3.8 → t 4.12; Example 10.10: hypnotism → one-tailed critical value 1.895 at 7 df; Example 10.11: bench press → t 0.91, critical 2.353 at 3 df',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

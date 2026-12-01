@@ -77,7 +77,7 @@ export const definition: CalculatorDefinition = {
         'SS_between = Σ s_j²/n_j − (Σ s_j)²/n, SS_within = SS_total − SS_between, df k − 1 and n − k, F = MS_between/MS_within, right-tailed; Example 13.1: diet plans 5 4.5 4 3 / 3.5 7 4.5 / 8 4 3.5 → SS_between 2.2458, SS_within 20.8542, MS 1.1229 and 2.9792, F 0.3769; assumptions: normal populations, independent random samples, equal variances',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.1',
   changelog: [

@@ -113,7 +113,7 @@ export const definition: CalculatorDefinition = {
         'Cost $27,000, residual $900, 3 years: straight line $8,700 a year to book value $900; DDB rate 2/3 → $18,000, $6,000, then $3,000 − $900 = $2,100 in the last year; units of production 8,700 hours → $3.00 an hour, 2,100, 2,300, 2,600 and 2,400 hours → $6,300, $6,900, $7,800, $5,100 (capped at 1,700 hours)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

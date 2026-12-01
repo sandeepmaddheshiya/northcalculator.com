@@ -88,7 +88,7 @@ export const definition: CalculatorDefinition = {
         'Elastic v₁,f = ((m₁ − m₂)v₁,i + 2m₂v₂,i) ÷ (m₁ + m₂); Example 9.10: proton 7.0 × 10⁶ m/s and neutron −4.0 × 10⁶ m/s stick → 1.5 × 10⁶ m/s; Example 9.11: 15 g puck at rest, 12 g puck at 2.5 m/s → 2.22 m/s and −0.28 m/s',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

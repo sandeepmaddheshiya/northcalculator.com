@@ -70,7 +70,7 @@ export const definition: CalculatorDefinition = {
       locator: 'GPA as grade points weighted by units: A 4.0, B 3.0, C 2.0, D 1.0, F 0.0',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

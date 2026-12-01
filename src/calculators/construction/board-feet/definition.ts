@@ -78,7 +78,7 @@ export const definition: CalculatorDefinition = {
         'Bd ft = thickness (in) × width (in) × length (ft) ÷ 12; a plank 2 in by 8 in by 24 ft = 32 board feet',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

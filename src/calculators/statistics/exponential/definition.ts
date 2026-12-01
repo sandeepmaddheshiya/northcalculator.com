@@ -89,7 +89,7 @@ export const definition: CalculatorDefinition = {
         'f(t) = λe^(−λt), F(t) = 1 − e^(−λt), R(t) = e^(−λt), mean 1/λ, median ln 2/λ ≅ 0.693/λ, variance 1/λ²; percent point G(p) = −β ln(1 − p); λ = 0.01 at 100 hours → PDF 0.0037, CDF 0.6321',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

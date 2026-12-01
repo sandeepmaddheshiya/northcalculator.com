@@ -90,7 +90,7 @@ export const definition: CalculatorDefinition = {
       locator: 'pound = 0.45359237 kg; cubic foot = 0.028316846592 m³; gallon (US) = 3.785411784 L',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

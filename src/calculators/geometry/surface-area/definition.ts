@@ -62,7 +62,7 @@ export const definition: CalculatorDefinition = {
         'prism SA = 2B + ph, cylinder SA = 2πr² + 2πrh; Example 10.56: 10 × 5 × 3 → 190 cm²; Example 10.60: cylinder r = 5, h = 12 → 534 in²',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

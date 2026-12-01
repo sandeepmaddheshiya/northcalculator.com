@@ -53,7 +53,7 @@ export const definition: CalculatorDefinition = {
         'Heron’s formula; Example 2.15: 5, 4, 7 → 4√6 ≈ 9.8; Example 2.16: the rearranged form ¼√((a + (b + c))(c − (a − b))(c + (a − b))(a + (b − c))) for a ≥ b ≥ c avoids rounding error in thin triangles',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

@@ -144,7 +144,7 @@ export const definition: CalculatorDefinition = {
         'X_C = 1 ÷ ωC (Eq. 15.3), X_L = ωL (Eq. 15.8), ω = 2πf; Example 15.1: 10 V at 60 Hz, 10 µF → 265 Ω and 3.8 × 10⁻² A; 15 mH → 5.7 Ω and 1.8 A',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

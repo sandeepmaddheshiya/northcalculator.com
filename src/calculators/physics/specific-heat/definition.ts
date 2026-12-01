@@ -141,7 +141,7 @@ export const definition: CalculatorDefinition = {
         'q = c × m × ΔT; water 4.184 J/(g·°C); Example 5.1: 800 g water from 21 to 85 °C → 2.1 × 10² kJ; Example 5.2: 6.64 kJ into 348 g, +21.2 °C → 0.900 J/(g·°C), aluminum; check: 502 g iron +225 °C → 5.07 × 10⁴ J',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

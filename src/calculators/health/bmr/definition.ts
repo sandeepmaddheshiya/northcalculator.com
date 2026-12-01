@@ -68,7 +68,7 @@ export const definition: CalculatorDefinition = {
         'Table 5.2, Schofield equations for BMR from body weight (kcal/day): women 30–60 y 8.126 kg + 845.6; men 18–30 y 15.057 kg + 692.2; Table 5.1 worked examples',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

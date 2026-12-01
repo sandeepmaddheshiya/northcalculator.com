@@ -65,7 +65,7 @@ export const definition: CalculatorDefinition = {
       locator: 'binary64 (double precision): about 15–17 significant decimal digits',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

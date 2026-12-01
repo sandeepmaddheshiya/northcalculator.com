@@ -142,7 +142,7 @@ export const definition: CalculatorDefinition = {
         'unit rates: Example 5.63, 525 miles in 9 hours; Example 5.65, 455 miles on 14 gallons = 32.5 miles per gallon',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

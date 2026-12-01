@@ -67,7 +67,7 @@ export const definition: CalculatorDefinition = {
         '36 observations; certified B0 = −0.262323073774029, B1 = 1.00211681802045, residual SD 0.884796396144373, R² = 0.999993745883712',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

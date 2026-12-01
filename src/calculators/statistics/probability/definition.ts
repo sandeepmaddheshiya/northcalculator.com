@@ -77,7 +77,7 @@ export const definition: CalculatorDefinition = {
         'P(A AND B) = P(A)P(B) when independent; P(A OR B) = P(A) + P(B) − P(A AND B); Example 3.14: 0.6 + 0.35 = 0.95; Example 3.15: 0.65 + 0.65 − 0.585 = 0.715; Example 3.19: P(B′) = 1 − P(B)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

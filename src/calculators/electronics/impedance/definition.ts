@@ -146,7 +146,7 @@ export const definition: CalculatorDefinition = {
         'φ = tan⁻¹((X_L − X_C) ÷ R) (Eq. 15.9), Z (Eq. 15.11); Example 15.2: 200 Hz, 0.100 V, 4.00 Ω, 3.00 mH, 800 µF → X_C 0.995 Ω, X_L 3.77 Ω, Z 4.87 Ω, I₀ 2.05 × 10⁻² A, φ 0.607 rad; §15.4 Example 15.3: ω = 1.00 × 10⁴ rad/s, 5.00 Ω, 2.00 mH, 4.00 µF, 4.00 V peak → Z 7.07 Ω, 0.801 W',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

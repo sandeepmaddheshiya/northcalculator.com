@@ -105,7 +105,7 @@ export const definition: CalculatorDefinition = {
       locator: 'APR = unit-period rate × unit-periods per year; monthly rate = APR ÷ 12',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

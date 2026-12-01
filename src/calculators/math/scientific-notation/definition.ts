@@ -63,7 +63,7 @@ export const definition: CalculatorDefinition = {
         'SI prefixes in steps of 10³ (kilo, mega, milli, micro …), the basis of engineering notation',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

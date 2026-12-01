@@ -137,7 +137,7 @@ export const definition: CalculatorDefinition = {
         'T = (Ȳ − μ₀) ÷ (s ÷ √N); ZARR13: N = 195, mean 9.261460, s 0.022789, H₀ μ = 5 → T = 2611.284, ν = 194, t(0.975, 194) = 1.9723, t(0.95, 194) = 1.6527, reject H₀',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

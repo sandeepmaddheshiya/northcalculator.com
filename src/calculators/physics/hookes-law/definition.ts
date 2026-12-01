@@ -101,7 +101,7 @@ export const definition: CalculatorDefinition = {
         'work to stretch a spring ½k(x_B² − x_A²) (§7.1, Example 7.5: 0.54 J for 6 cm → k = 3 N/cm; 6 → 12 cm takes 1.62 J); T = 2π√(m/k) (§15.1, Eq. 15.10; Example 15.2: 2.00 kg on 32.00 N/m → 1.57 s)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

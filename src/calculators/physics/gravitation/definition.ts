@@ -82,7 +82,7 @@ export const definition: CalculatorDefinition = {
         'Example 13.1: two 9000 kg spacecraft 10.0 m apart → 5.4 × 10⁻⁵ N, 6.0 × 10⁻⁹ m/s²; Example 13.2: two galaxies of 1.6 × 10⁴² kg, 2.375 × 10²² m apart → 3.0 × 10²⁹ N',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

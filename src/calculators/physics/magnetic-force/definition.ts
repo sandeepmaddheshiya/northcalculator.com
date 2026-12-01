@@ -113,7 +113,7 @@ export const definition: CalculatorDefinition = {
         'm_α = 6.644 657 3450 × 10⁻²⁷ kg, mₑ = 9.109 383 7139 × 10⁻³¹ kg, mₚ = 1.672 621 925 95 × 10⁻²⁷ kg (CODATA 2022); e = 1.602 176 634 × 10⁻¹⁹ C (exact)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

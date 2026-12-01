@@ -68,7 +68,7 @@ export const definition: CalculatorDefinition = {
         'J = F_ave·Δt = Δp (Eq. 9.5–9.7); 1400 kg at 15 m/s → 21,000 kg·m/s; Example 9.2: 860 N driver from 27 m/s in 2.5 s → 948 N, in 0.20 s → 11,853 N; Example 9.3: 2 × 10⁹ kg to 7.5 × 10⁷ m/s in 60 s → 2.5 × 10¹⁵ N',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

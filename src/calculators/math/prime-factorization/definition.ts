@@ -54,7 +54,7 @@ export const definition: CalculatorDefinition = {
         'test primes up to √n; Example 3.7: 2,117 = 29 × 73; Example 3.10: 2,917 is prime; Example 3.11: 140 = 2² × 5 × 7; Example 3.13: 135 = 3³ × 5; Example 3.14: 10,241 = 7² × 11 × 19; Example 3.16: 1,400 = 2³ × 5² × 7',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

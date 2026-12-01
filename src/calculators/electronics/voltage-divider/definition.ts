@@ -93,7 +93,7 @@ export const definition: CalculatorDefinition = {
         'Example 10.2: four 20 Ω and one 10 Ω in series on 9 V → 0.1 A, 2 V across each 20 Ω, 1 V across the 10 Ω',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

@@ -133,7 +133,7 @@ export const definition: CalculatorDefinition = {
         'mₑ = 9.109 383 7139 × 10⁻³¹ kg, mₚ = 1.672 621 925 95 × 10⁻²⁷ kg, mₙ = 1.674 927 500 56 × 10⁻²⁷ kg (CODATA 2022); h = 6.626 070 15 × 10⁻³⁴ J s (exact)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

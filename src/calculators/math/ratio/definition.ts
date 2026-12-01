@@ -77,7 +77,7 @@ export const definition: CalculatorDefinition = {
         'Example 6.42: x/63 = 4/7 gives 36; Example 6.45: 5 ml per 25 lb gives 16 ml for 80 lb; Example 6.47: $325 at 12.54 pesos gives 4,075.5',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

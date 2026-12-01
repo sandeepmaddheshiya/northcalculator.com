@@ -50,7 +50,7 @@ export const definition: CalculatorDefinition = {
         'System 1: the week containing January 1 is week 1 (weeks begin Sunday by default); System 2 is ISO 8601; 3/9/2012 is week 10',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

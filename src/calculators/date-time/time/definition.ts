@@ -75,7 +75,7 @@ export const definition: CalculatorDefinition = {
         'Table 8, non-SI units accepted for use with the SI: min = 60 s, h = 3600 s, d = 86 400 s',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

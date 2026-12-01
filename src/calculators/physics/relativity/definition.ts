@@ -87,7 +87,7 @@ export const definition: CalculatorDefinition = {
         'Δt = γΔτ (Eq. 5.1), L = L₀/γ (Eq. 5.3); Example 5.1: 5830 m/s for 1 s → 1 s + 1.89 × 10⁻¹⁰ s; Example 5.3: muon 0.950c, 2.20 µs → 7.05 µs; Example 5.4: 6.00 × 10⁷ m/s over 0.200 m → 3.33 ns lab, 3.26 ns proper; §5.4: muon range 2.01 km → 0.627 km in its frame',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

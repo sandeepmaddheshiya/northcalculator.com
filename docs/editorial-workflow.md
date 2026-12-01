@@ -9,7 +9,7 @@ The owner is currently the sole reviewer (ADR-011). Pages ship with `review.stat
 3. **Write content** following `docs/content-guidelines.md`: answer-first summary, how it works, examples, guidance, FAQ, sources.
 4. **Automated gates (CI):** types, lint, unit tests, content gate, i18n parity, build page checks, bundle budget, E2E + axe, Lighthouse.
 5. **Publish** with status `pending`. The page shows "results tested automatically, not yet reviewed by a person (review pending)" (ADR-029).
-6. **Owner review:** see the checklist below. On approval, set `review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: 'YYYY-MM-DD' }`, bump `version`, add a changelog entry and update `contentUpdated`.
+6. **Owner review:** see the checklist below. On approval, set `review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: 'YYYY-MM-DD' }`, and, only if the content changed, bump `version`, add a changelog entry and update `contentUpdated` (ADR-030).
 7. **Translation (Phase 4):** machine draft → fluent human review → localise examples, currency and rules → add the locale to `locales`. A page doesn't exist in a locale until this step is done.
 
 ## Owner review checklist (per page)

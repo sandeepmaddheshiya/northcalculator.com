@@ -63,7 +63,7 @@ export const definition: CalculatorDefinition = {
       locator: 'A = πr², C = 2πr; Example 9.41: r = 2.5 ft gives A ≈ 19.625 ft² with π ≈ 3.14',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

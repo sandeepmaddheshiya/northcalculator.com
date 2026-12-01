@@ -152,7 +152,7 @@ export const definition: CalculatorDefinition = {
         'pH = pKa + log([A⁻]/[HA]); acetate buffer, Ka 1.8 × 10⁻⁵ → 4.74, after 1.0 × 10⁻⁴ mol NaOH → 4.75; blood: pKa 6.1, 0.024 M base, 0.0012 M acid → 7.4',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

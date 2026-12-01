@@ -75,7 +75,7 @@ export const definition: CalculatorDefinition = {
         'P(x; p, n) = C(n, x) pˣ(1 − p)ⁿ⁻ˣ; F(x) = Σ P(i) for i ≤ x; mean np; standard deviation √(np(1 − p))',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

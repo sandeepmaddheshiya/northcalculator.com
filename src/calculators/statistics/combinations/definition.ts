@@ -58,7 +58,7 @@ export const definition: CalculatorDefinition = {
         'nPr = n! ÷ (n − r)!; Example 7.4: 8 × 7 × 6 = 336, 8! = 40,320; Example 7.6: 12P3 = 1,320, 8P5 = 6,720; Example 7.7: 312P2 = 97,032',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

@@ -126,7 +126,7 @@ export const definition: CalculatorDefinition = {
         'molarity = moles of solute ÷ liters of solution; Example 13.6.1: 42.23 g NH₄Cl (53.50 g/mol) in 500.0 mL → 1.579 M; Example 13.6.3: 4.88 mol at 2.35 M → 2.08 L; Example 13.6.4: 3.00 L of 0.250 M KMnO₄ (158.04 g/mol) → 119 g',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

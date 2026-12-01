@@ -126,7 +126,7 @@ export const definition: CalculatorDefinition = {
         'V_S/V_P = N_S/N_P (Eq. 15.21), I_S = (N_P/N_S) I_P (Eq. 15.23); Example 15.6: 12 kV to 240 V → N_S/N_P = 1/50; 2.0 A in → 100 A out; line loss (2.0 A)² × 200 Ω = 800 W vs 2 × 10⁶ W without stepping up',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

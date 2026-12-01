@@ -98,7 +98,7 @@ export const definition: CalculatorDefinition = {
         'y = y₀ + v₀y t − ½gt² (Eq. 3.39), R = v₀² sin 2θ₀ ÷ g (Eq. 3.71); Example 3.5: 25.0 m/s at 35.0° landing 20.0 m lower → 3.96 s, 31.9 m/s at 50.1° below horizontal; Figure 3.38: 30, 40, 50 m/s at 45° → 91.8, 163, 255 m',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

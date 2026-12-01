@@ -109,7 +109,7 @@ export const definition: CalculatorDefinition = {
         'monthly loan payment formula with monthly rate r/12, used to check single-debt payoff times',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

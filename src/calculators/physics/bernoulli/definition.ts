@@ -113,7 +113,7 @@ export const definition: CalculatorDefinition = {
         'p + ½ρv² + ρgh = constant along a streamline (Eq. 14.16); Example 14.6: 4.24 × 10⁵ N/m²; Example 14.7: 1.62 × 10⁶ N/m² gauge, 12.4 → 56.6 m/s, 10.0 m rise → nozzle −2.9 kPa ≈ 0 gauge',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

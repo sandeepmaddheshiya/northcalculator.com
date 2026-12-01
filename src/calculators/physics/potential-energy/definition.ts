@@ -151,7 +151,7 @@ export const definition: CalculatorDefinition = {
       locator: 'foot = 0.3048 m; pound (avoirdupois) = 0.45359237 kg (exact)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

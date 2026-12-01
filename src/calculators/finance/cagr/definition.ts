@@ -72,7 +72,7 @@ export const definition: CalculatorDefinition = {
       locator: 'compound growth: 100 × (1.03)²⁵ = 209; Table 7.3 values of an original 100',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

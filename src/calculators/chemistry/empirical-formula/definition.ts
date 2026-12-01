@@ -71,7 +71,7 @@ export const definition: CalculatorDefinition = {
         'Abridged values to five significant figures, e.g. H 1.008, C 12.011, N 14.007, O 15.999',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

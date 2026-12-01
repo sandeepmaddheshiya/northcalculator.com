@@ -65,7 +65,7 @@ export const definition: CalculatorDefinition = {
         'M₁V₁ = M₂V₂; 100. mL of 2.0 M HCl to 500. mL → 0.40 M; Example 13.7.1: 8.00 L of 0.50 M HNO₃ from 16 M → 0.25 L; Exercise 13.7.1: 76.5 mL of 0.885 M KBr to 0.500 M → 135.4 mL',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

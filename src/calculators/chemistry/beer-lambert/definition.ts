@@ -130,7 +130,7 @@ export const definition: CalculatorDefinition = {
         'A = log₁₀(I₀/I) = εlc; ε in L mol⁻¹ cm⁻¹; Example 1: A = 1 → 10% transmitted, 90% absorbed; Example 2: guanosine, ε₂₇₅ 8400 M⁻¹ cm⁻¹, 1 cm, A₂₇₅ 0.70 → 8.33 × 10⁻⁵ mol/L',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

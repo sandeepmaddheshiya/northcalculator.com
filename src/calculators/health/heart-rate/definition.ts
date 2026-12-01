@@ -66,7 +66,7 @@ export const definition: CalculatorDefinition = {
         'abstract: HRmax = 208 − 0.7 × age in healthy adults, from 18,712 subjects in 351 studies; independent of sex and activity',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

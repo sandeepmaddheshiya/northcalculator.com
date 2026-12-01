@@ -110,7 +110,7 @@ export const definition: CalculatorDefinition = {
         '% m/m = solute ÷ (solute + solvent) × 100%; 25.0 g sugar in 100.0 g water → 20.0%; Example 1: 36.5 g NaCl in 355 g solution → 10.3%; Exercise: 15.8 g dextrose in 2.00 × 10² g solution → 7.90%',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

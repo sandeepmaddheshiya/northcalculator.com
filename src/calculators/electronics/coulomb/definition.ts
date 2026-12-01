@@ -84,7 +84,7 @@ export const definition: CalculatorDefinition = {
         'ε₀ = 8.854 187 8188(14) × 10⁻¹² F/m (2022 CODATA); e = 1.602 176 634 × 10⁻¹⁹ C exactly',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

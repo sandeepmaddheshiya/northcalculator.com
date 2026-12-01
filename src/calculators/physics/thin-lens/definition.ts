@@ -107,7 +107,7 @@ export const definition: CalculatorDefinition = {
         'Eq. 2.19 and 2.22; Example 2.4 (f = 10.0 cm): d_o = 50.0 → 12.5 cm, m = −0.250; d_o = 5.00 → −10.0 cm, m = +2.00; d_o = 20.0 → 20.0 cm, m = −1.00; Example 2.5: d_o = 0.75 m, d_i = 1.5 m → f = 0.50 m',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

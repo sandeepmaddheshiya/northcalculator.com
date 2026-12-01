@@ -81,7 +81,7 @@ export const definition: CalculatorDefinition = {
         'the inflation rate is the percentage change in a price index; an index from 69.71 to 89.90 is a 28.96% rise',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

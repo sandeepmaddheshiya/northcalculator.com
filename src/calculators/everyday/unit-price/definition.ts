@@ -76,7 +76,7 @@ export const definition: CalculatorDefinition = {
         'a 64-ounce bottle of ketchup at $4.49 (7¢ per ounce) is a worse deal than a 38-ounce bottle at $2.29 (6¢ per ounce)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

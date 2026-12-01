@@ -97,7 +97,7 @@ export const definition: CalculatorDefinition = {
         'nine-point grading scale: A1 91–100 = 10.0, A2 = 9.0 … D 33–40 = 4.0, E1 = 3.0, E2 = 2.0; 9.5 × CGPA',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

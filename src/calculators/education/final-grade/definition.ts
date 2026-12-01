@@ -69,7 +69,7 @@ export const definition: CalculatorDefinition = {
       locator: 'homework 40%, quizzes 30%, final exam 30% (80%)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

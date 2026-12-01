@@ -68,7 +68,7 @@ export const definition: CalculatorDefinition = {
         'locator i = (k/100)(n + 1), averaging the neighbours when i is not whole; percentile of x = (x + 0.5y)/n × 100; IQR = Q3 − Q1, outliers beyond 1.5 IQR; Example 2.13: 13 house prices → Q1 308,750, median 488,800, Q3 649,000, 5,500,000 an outlier',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

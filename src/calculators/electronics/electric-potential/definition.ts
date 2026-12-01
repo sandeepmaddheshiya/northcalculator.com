@@ -156,7 +156,7 @@ export const definition: CalculatorDefinition = {
         'ε₀ = 8.854 187 8188 × 10⁻¹² F m⁻¹ (CODATA 2022); k = 1/(4πε₀) ≈ 8.98755 × 10⁹ N·m²/C²',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

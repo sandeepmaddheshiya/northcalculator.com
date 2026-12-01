@@ -101,7 +101,7 @@ export const definition: CalculatorDefinition = {
         'e = 1 − T_c/T_h (Eq. 4.5), K_R = T_c/(T_h − T_c) (Eq. 4.6), K_P = T_h/(T_h − T_c) (Eq. 4.7); Example 4.2: e 0.60, T_c 300 K → T_h 750 K; W 300 J → Q_h 500 J, Q_c 200 J; Example 4.3: heat pump 0 °C to 20.0 °C delivering 30.0 kJ → W 2 kJ',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

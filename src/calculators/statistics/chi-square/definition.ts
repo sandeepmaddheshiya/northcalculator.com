@@ -113,7 +113,7 @@ export const definition: CalculatorDefinition = {
         'χ² = Σ (Oᵢ − Eᵢ)²/Eᵢ, reject if χ² > χ²(1−α, k−c); df 29 at α = 0.05 → 42.557; table: df 1 → 3.841 and 6.635, df 4 → 9.488 and 13.277, df 10 → 18.307 and 23.209 (α = 0.05 and 0.01)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

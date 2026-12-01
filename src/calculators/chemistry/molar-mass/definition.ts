@@ -69,7 +69,7 @@ export const definition: CalculatorDefinition = {
         'aspirin 180.16, chloroform 119.37, glucose 180.16, caffeine 194.19, water 18.015, sucrose 342.30, CuSO₄·5H₂O 249.69 g/mol',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

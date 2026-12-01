@@ -76,7 +76,7 @@ export const definition: CalculatorDefinition = {
         'a_c = v²/r (Eq. 4.27), ω = 2π/T; Example 4.10: 134.1 m/s at 1 g (9.8 m/s²) → r = 1835 m',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

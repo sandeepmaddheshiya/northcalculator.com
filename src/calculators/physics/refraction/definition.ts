@@ -137,7 +137,7 @@ export const definition: CalculatorDefinition = {
         'n₁ sin θ₁ = n₂ sin θ₂ (Eq. 1.4); Example 1.2: 30.0° → 22.0° → n₂ = 1.33; Example 1.3: diamond → 11.9°; §1.4 θc = sin⁻¹(n₂ ÷ n₁) (Eq. 1.5), Example 1.4: polystyrene → 42.2°',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

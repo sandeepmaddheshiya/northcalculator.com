@@ -86,7 +86,7 @@ export const definition: CalculatorDefinition = {
         'P(N > n) = (1 − p)ⁿ, F(n) = 1 − (1 − p)ⁿ, E(N) = 1/p, var = (1 − p)/p²; memoryless: P(N > n + m | N > m) = P(N > n); M = N − 1: E(M) = (1 − p)/p',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-12-01', note: 'First published.' }],

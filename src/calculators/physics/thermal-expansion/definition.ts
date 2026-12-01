@@ -166,7 +166,7 @@ export const definition: CalculatorDefinition = {
         'ΔL = αLΔT (Eq. 1.2), ΔA = 2αAΔT (Eq. 1.3), ΔV = βVΔT, β = 3α (Eq. 1.4); Table 1.2; thermal stress F/A = YαΔT; Example 1.2: bridge 0.84 m; Example 1.3: gasoline 1.10 L; Example 1.4: concrete, Y = 20 × 10⁹ N/m², α = 12 × 10⁻⁶/°C, 5 to 38 °C → 7.9 × 10⁶ N/m²',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

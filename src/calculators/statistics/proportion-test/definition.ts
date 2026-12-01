@@ -101,7 +101,7 @@ export const definition: CalculatorDefinition = {
         'z = (p̂ − p₀) ÷ √(p₀(1 − p₀)/N); min(Np₀, N(1 − p₀)) ≥ 5; 26 defective of 200 wafers vs p₀ = 0.10, one-sided, α 0.05 → z 1.414 < 1.645, cannot reject',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

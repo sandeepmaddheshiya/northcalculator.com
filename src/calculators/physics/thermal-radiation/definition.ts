@@ -127,7 +127,7 @@ export const definition: CalculatorDefinition = {
         'σ = 5.670 374 419… × 10⁻⁸ W m⁻² K⁻⁴ (exact); b = 2.897 771 955… × 10⁻³ m K (exact), CODATA 2022',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-12-01', note: 'First published.' }],

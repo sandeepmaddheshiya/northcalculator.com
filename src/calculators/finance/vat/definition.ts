@@ -77,7 +77,7 @@ export const definition: CalculatorDefinition = {
       locator: 'standard rate 20%, reduced rate 5%, zero rate 0%',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

@@ -114,7 +114,7 @@ export const definition: CalculatorDefinition = {
         'I(t) = (ε/R)(1 − e^(−t/τ_L)) (Eq. 14.24), τ_L = L/R (Eq. 14.25), U = ½LI² (Eq. 14.26); Example 14.4: 2.0 V, 4.0 Ω, 4.0 H → τ 1.0 s, I(2τ) 0.43 A, I(∞) 0.50 A, |V_L(2τ)| 0.27 V; Example 14.5: current halves in 0.69 s, energy falls to 1.0% in 2.3 s',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

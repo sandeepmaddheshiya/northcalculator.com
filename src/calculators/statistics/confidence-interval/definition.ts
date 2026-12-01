@@ -124,7 +124,7 @@ export const definition: CalculatorDefinition = {
         'Ȳ ± t(1−α/2, N−1)·s/√N; N = 195, mean 9.261460, s = 0.022789, t = 1.9723 → (9.258242, 9.264679); Wilson interval for a proportion (§7.2.4.1: p̂ = 0.13, n = 200, one-sided lower limit 0.09577); t table §1.3.6.7.2',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

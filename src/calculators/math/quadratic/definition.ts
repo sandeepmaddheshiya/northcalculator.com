@@ -52,7 +52,7 @@ export const definition: CalculatorDefinition = {
         'Example 9: x² + 5x + 1 = 0 → (−5 ± √21)/2; Example 10: x² + x + 2 = 0 → (−1 ± i√7)/2; Example 11 and Table 1: discriminant 0, 100, 49, −80 and what each means',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

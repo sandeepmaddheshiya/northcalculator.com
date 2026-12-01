@@ -83,7 +83,7 @@ export const definition: CalculatorDefinition = {
         'ω = √(g/L), T = 2π√(L/g) (Eq. 15.18–15.19), independent of mass and nearly of amplitude below 15°; Example 15.3: 9.8281 m/s²',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

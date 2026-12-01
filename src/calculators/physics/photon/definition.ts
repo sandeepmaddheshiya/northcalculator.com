@@ -130,7 +130,7 @@ export const definition: CalculatorDefinition = {
         'h = 6.626 070 15 × 10⁻³⁴ J Hz⁻¹ (exact); e = 1.602 176 634 × 10⁻¹⁹ C (exact); c = 299 792 458 m/s (exact)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],

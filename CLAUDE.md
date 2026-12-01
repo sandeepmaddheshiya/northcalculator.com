@@ -8,7 +8,7 @@ Read `BRIEF.md` (the owner's brief, condensed) and `docs/decisions.md` (ADRs) be
 - Phase 4: tooling and runbook ✅ (`pnpm i18n:status`, docs/i18n-rollout.md); no locale goes live until a fluent reviewer signs it off (ADR-026).
 - Phase 5: embeds ✅ (`/embed/{locale}/{id}`, ADR-024); workers deferred (ADR-025); Wave 2 calculators not started.
 - Phase 6: launch docs ✅ (docs/seo-launch-checklist.md, docs/growth.md); deploy, DNS and Search Console need the owner.
-- Phase 7: `pnpm check:stale` flags overdue reviews. All calculators are `review: pending` until the owner reviews them (ADR-011).
+- Phase 7: `pnpm check:stale` flags overdue reviews. The owner reviewed the first 174 calculators (2026-12-01, ADR-030); new ones start `review: pending` (ADR-011).
 - Next: more Wave 1 calculators via `pnpm new:calculator`, highest demand first.
 
 ## Commands

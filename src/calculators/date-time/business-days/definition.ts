@@ -118,7 +118,7 @@ export const definition: CalculatorDefinition = {
       locator: 'Monday is 1 and Sunday is 7; date(2002, 12, 4).isoweekday() == 3, a Wednesday',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

@@ -72,7 +72,7 @@ export const definition: CalculatorDefinition = {
         'v = λ/T = λf (Eq. 16.1); c = 2.99792458 × 10⁸ m/s; Example 16.1: 5.00 m/s at 2.00 Hz → T = 0.50 s, λ = 2.50 m; Example 16.2: λ = 8.00 cm at 2.00 cm/s → T = 4.00 s, f = 0.25 Hz',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

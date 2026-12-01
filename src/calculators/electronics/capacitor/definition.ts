@@ -95,7 +95,7 @@ export const definition: CalculatorDefinition = {
         'C = Q/V (Eq. 8.1); U = ½CV² = Q²/2C = ½QV (Eq. 8.10); Example 8.8: 12.0 µF at 4.0 V → 96 µJ, 2.0 µF at 8.0 V → 64 µJ; Example 8.9: 8.00 µF',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

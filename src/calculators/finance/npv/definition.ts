@@ -67,7 +67,7 @@ export const definition: CalculatorDefinition = {
         'NPV and profitability index = PV of cash flows ÷ initial investment; 200,000 with 40,000 a year for 10 years at 8% → NPV 68,400 and index 1.342 (with the 6.710 table factor); Yellow Industries 135,000, 40,000 × 5 at 10% → 16,640',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

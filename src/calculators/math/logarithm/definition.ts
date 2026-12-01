@@ -66,7 +66,7 @@ export const definition: CalculatorDefinition = {
       locator: 'change-of-base formula: log_a M = log_b M ÷ log_b a',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

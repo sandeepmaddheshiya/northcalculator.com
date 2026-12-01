@@ -74,7 +74,7 @@ export const definition: CalculatorDefinition = {
       locator: 'horsepower (550 ft·lbf/s) = 7.456999 E+02 W',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],

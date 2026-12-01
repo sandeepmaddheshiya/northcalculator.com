@@ -81,7 +81,7 @@ export const definition: CalculatorDefinition = {
         'standard acceleration of free fall gₙ = 9.80665 m/s²; pound-force = 4.448222 N; pound = 0.45359237 kg; foot = 0.3048 m',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

@@ -93,7 +93,7 @@ export const definition: CalculatorDefinition = {
       locator: 'How To: round a decimal; Examples 5.9–5.10: 18.379 → 18.38, 18.4 and 18',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

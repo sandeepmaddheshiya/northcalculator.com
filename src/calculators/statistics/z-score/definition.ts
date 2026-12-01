@@ -82,7 +82,7 @@ export const definition: CalculatorDefinition = {
       locator: 'area from 0 to z: 1.00 → 0.34134, 1.96 → 0.47500, 2.00 → 0.47725, 3.00 → 0.49865',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

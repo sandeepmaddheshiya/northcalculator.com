@@ -50,7 +50,7 @@ export const definition: CalculatorDefinition = {
       locator: 'Table 8: minute, hour and day accepted for use with the SI (1 d = 86 400 s)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

@@ -70,7 +70,7 @@ export const definition: CalculatorDefinition = {
         'sin π/12 = ¼√2(√3 − 1), tan π/12 = 2 − √3, csc π/12 = √2(√3 + 1), … through π; tan π/2 = ∞',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],

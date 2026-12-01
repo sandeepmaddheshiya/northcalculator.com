@@ -149,7 +149,7 @@ export const definition: CalculatorDefinition = {
       locator: 'R = 8.314 462 618… J mol⁻¹ K⁻¹ (exact)',
     },
   ],
-  review: { status: 'pending' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
