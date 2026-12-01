@@ -76,7 +76,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['time-duration', 'hours-worked', 'days-until'],
+  related: ['time-duration', 'time', 'hours-worked', 'date-add', 'days-until'],
   examples: [
     {
       id: 'winter',

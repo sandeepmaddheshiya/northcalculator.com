@@ -178,6 +178,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'grade', text: 'For one course with weighted assignments, use the {link}.' },
+    { id: 'cgpa', text: 'To turn a CBSE CGPA into a percentage, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate my GPA?',

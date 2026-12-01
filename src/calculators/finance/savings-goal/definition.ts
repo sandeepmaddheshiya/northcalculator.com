@@ -104,7 +104,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['compound-interest', 'roi', 'simple-interest'],
+  related: ['compound-interest', 'simple-interest', 'inflation', 'cagr', 'debt-payoff', 'mortgage'],
   examples: [
     {
       id: 'richard',

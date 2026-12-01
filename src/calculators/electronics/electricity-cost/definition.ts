@@ -102,7 +102,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['ohms-law', 'power-converter', 'energy-converter'],
+  related: ['power-converter', 'energy-converter', 'ohms-law', 'transformer', 'unit-price'],
   examples: [
     {
       id: 'bulb',

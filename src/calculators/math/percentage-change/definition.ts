@@ -65,7 +65,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['percentage', 'cagr', 'discount'],
+  related: ['percentage', 'percent-difference', 'discount', 'cagr', 'inflation'],
   examples: [
     { id: 'fees', inputs: { from: 26, to: 36 }, expect: { change: 38.4615 } },
     { id: 'gas', inputs: { from: 3.71, to: 3.64 }, expect: { change: -1.8868 } },

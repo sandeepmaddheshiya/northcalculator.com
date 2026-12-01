@@ -159,6 +159,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'scientific-notation', text: 'For very large or very small numbers, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do you round to 2 decimal places?',

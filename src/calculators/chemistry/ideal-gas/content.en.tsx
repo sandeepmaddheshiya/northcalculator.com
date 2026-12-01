@@ -139,6 +139,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'combined-gas',
+      text: 'To compare one gas sample before and after a change, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'What is R in PV = nRT?',

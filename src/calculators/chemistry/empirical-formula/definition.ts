@@ -75,7 +75,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['percent-composition', 'molar-mass', 'molarity'],
+  related: ['percent-composition', 'molar-mass', 'percent-yield', 'ratio', 'lcm-gcf'],
   examples: [
     {
       id: 'nicotine',

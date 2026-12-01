@@ -116,6 +116,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'dilution', text: 'To weaken a solution you already have, use the {link}.' },
+    { id: 'concentration', text: 'For other ways to state concentration, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate molarity?',

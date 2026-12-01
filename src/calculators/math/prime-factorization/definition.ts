@@ -58,7 +58,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['lcm-gcf', 'exponent', 'root'],
+  related: ['lcm-gcf', 'fraction', 'exponent', 'root', 'ratio'],
   examples: [
     { id: 'eightyFour', inputs: { n: 84 }, expect: { factors: '2² × 3 × 7' } },
     { id: 'big', inputs: { n: 10241 }, expect: { factors: '7² × 11 × 19' } },

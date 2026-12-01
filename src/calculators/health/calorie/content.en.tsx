@@ -136,6 +136,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'calories-burned', text: 'For the energy used in one activity, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How many calories do I need a day?',

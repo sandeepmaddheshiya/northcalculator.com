@@ -98,7 +98,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['confidence-interval', 'z-score', 'percentage'],
+  related: ['confidence-interval', 'proportion-test', 't-test', 'percentage', 'random-number'],
   examples: [
     { id: 'poll', inputs: { type: 'proportion', margin: 3, p: 50, level: 90 }, expect: { n: 752 } },
     { id: 'mean', inputs: { type: 'mean', margin: 2, sd: 15, level: 95 }, expect: { n: 217 } },

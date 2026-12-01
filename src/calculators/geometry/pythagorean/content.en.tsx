@@ -107,6 +107,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'triangle',
+      text: 'If you know all three sides and there may be no right angle, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'How do I find the hypotenuse?',

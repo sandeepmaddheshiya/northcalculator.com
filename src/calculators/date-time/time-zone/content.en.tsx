@@ -115,6 +115,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'time-duration',
+      text: 'For the time between two readings in the same place, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'How do I convert time between two time zones?',

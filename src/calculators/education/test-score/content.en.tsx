@@ -113,6 +113,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'grade', text: 'To combine several tests with different weights, use the {link}.' },
+    { id: 'final-grade', text: 'To see what you need on the last exam, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate my test score percentage?',

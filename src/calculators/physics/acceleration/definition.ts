@@ -120,7 +120,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['speed-distance-time', 'force', 'free-fall'],
+  related: ['free-fall', 'force', 'speed-distance-time', 'torque', 'projectile'],
   examples: [
     {
       id: 'subway',

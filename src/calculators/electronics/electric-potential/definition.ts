@@ -160,7 +160,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],
-  related: ['coulomb', 'capacitor', 'ohms-law'],
+  related: ['coulomb', 'capacitor', 'magnetic-force', 'voltage-divider', 'ohms-law'],
   examples: [
     {
       id: 'sphere',

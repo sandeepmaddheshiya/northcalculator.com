@@ -126,6 +126,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'kinetic-energy', text: 'For energy of motion, use the {link}.' }],
   faqs: [
     {
       q: 'What is the formula for gravitational potential energy?',

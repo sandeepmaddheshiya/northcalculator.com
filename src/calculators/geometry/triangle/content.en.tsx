@@ -106,6 +106,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'pythagorean',
+      text: 'For a right triangle with two known sides, the {link} is quicker.',
+    },
+  ],
   faqs: [
     {
       q: 'How do I find the area of a triangle with three sides?',

@@ -169,7 +169,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['gravitation', 'centripetal', 'speed-distance-time'],
+  related: ['gravitation', 'centripetal', 'pendulum', 'relativity', 'scientific-notation'],
   examples: [
     {
       id: 'iss',

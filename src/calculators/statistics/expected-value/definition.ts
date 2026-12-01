@@ -56,7 +56,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['probability', 'binomial', 'average'],
+  related: ['probability', 'binomial', 'geometric', 'average', 'dice'],
   examples: [
     { id: 'soccer', inputs: { pairs: '0 0.2; 1 0.5; 2 0.3' }, expect: { mean: 1.1, sd: 0.7 } },
     {

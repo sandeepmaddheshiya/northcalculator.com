@@ -129,6 +129,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'percentage-change',
+      text: 'When one value clearly comes before the other, use the {link} instead.',
+    },
+  ],
   faqs: [
     {
       q: 'What is the formula for percent difference?',

@@ -140,6 +140,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'roi', text: 'For the gain or loss on one purchase, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate CAGR?',

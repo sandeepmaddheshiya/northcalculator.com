@@ -67,7 +67,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['circle', 'volume', 'area-converter'],
+  related: ['volume', 'circle', 'triangle', 'surface-area', 'area-converter'],
   examples: [
     {
       id: 'rectangle',

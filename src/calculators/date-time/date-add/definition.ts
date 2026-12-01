@@ -114,7 +114,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['date-difference', 'age'],
+  related: ['date-difference', 'days-until', 'business-days', 'age', 'week-number'],
   examples: [
     { id: 'ninety', inputs: { start: '2026-11-24', days: 90 }, expect: { result: '2027-02-22' } },
     {

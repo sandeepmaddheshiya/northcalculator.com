@@ -85,7 +85,14 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['cagr', 'compound-interest', 'percentage-change'],
+  related: [
+    'cagr',
+    'compound-interest',
+    'percentage-change',
+    'savings-goal',
+    'salary',
+    'currency-converter',
+  ],
   examples: [
     { id: 'since2000', inputs: { amount: 100, from: 2000, to: 2024 }, expect: { value: 182.17 } },
     { id: 'century', inputs: { amount: 1, from: 1913, to: 2025 }, expect: { value: 32.52 } },

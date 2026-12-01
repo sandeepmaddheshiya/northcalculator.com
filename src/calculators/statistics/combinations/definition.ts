@@ -62,7 +62,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['probability', 'lcm-gcf', 'random-number'],
+  related: ['probability', 'binomial', 'dice', 'expected-value', 'random-number'],
   examples: [
     { id: 'committee', inputs: { n: 8, r: 3 }, expect: { nCr: '56', nPr: '336' } },
     { id: 'poker', inputs: { n: 52, r: 2 }, expect: { nCr: '1,326', nPr: '2,652' } },

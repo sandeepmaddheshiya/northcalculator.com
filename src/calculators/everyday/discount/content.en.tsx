@@ -136,6 +136,13 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'percentage-change',
+      text: 'To find the percentage off from two prices, use the {link}.',
+    },
+    { id: 'sales-tax', text: 'To add tax to the sale price, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate a discount?',

@@ -114,7 +114,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],
-  related: ['molarity', 'colligative', 'percent-composition'],
+  related: ['molarity', 'dilution', 'colligative', 'percent-composition', 'beer-lambert'],
   examples: [
     {
       id: 'antifreeze',

@@ -14,7 +14,13 @@ export const definition = quantityDefinition({
     'oven temperature',
     '°F to °C',
   ],
-  related: ['unit-converter', 'length-converter', 'weight-converter'],
+  related: [
+    'unit-converter',
+    'weight-converter',
+    'specific-heat',
+    'thermal-expansion',
+    'pressure-converter',
+  ],
   examples: [
     { id: 'body', inputs: { v: 98.6, from: 'f', to: 'c' }, expect: { result: 37 } },
     { id: 'minus40', inputs: { v: -40, from: 'c', to: 'f' }, expect: { result: -40 } },

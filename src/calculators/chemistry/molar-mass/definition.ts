@@ -73,7 +73,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['scientific-notation', 'percentage', 'rounding'],
+  related: ['percent-composition', 'empirical-formula', 'molarity', 'ideal-gas', 'percent-yield'],
   examples: [
     { id: 'aspirin', inputs: { formula: 'C9H8O4', mass: 10 }, expect: { molarMass: 180.159 } },
     { id: 'hydrate', inputs: { formula: 'CuSO4·5H2O', mass: 10 }, expect: { molarMass: 249.677 } },

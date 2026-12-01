@@ -129,6 +129,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'gpa', text: 'To average several courses, use the {link}.' }],
   faqs: [
     {
       q: 'How do I convert a percentage to a 4.0 GPA?',

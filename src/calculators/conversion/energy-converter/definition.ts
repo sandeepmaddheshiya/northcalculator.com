@@ -14,7 +14,7 @@ export const definition = quantityDefinition({
     'kilocalories',
     'electricity units',
   ],
-  related: ['unit-converter', 'calorie', 'bmr'],
+  related: ['power-converter', 'electricity-cost', 'calorie', 'unit-converter', 'kinetic-energy'],
   examples: [
     { id: 'diet', inputs: { v: 2000, from: 'kcal', to: 'kj' }, expect: { result: 8368 } },
     { id: 'kwh', inputs: { v: 1, from: 'kwh', to: 'btu' }, expect: { result: 3412.14163313 } },

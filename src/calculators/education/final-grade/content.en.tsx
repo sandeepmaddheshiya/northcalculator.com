@@ -136,6 +136,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'grade', text: 'To work out your current grade first, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate what I need on my final?',

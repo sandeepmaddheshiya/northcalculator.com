@@ -232,6 +232,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'dti', text: 'To see how the payment compares with your income, use the {link}.' },
+    { id: 'loan', text: 'For a loan that is not for a home, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How is a monthly mortgage payment calculated?',

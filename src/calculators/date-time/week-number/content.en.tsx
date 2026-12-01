@@ -136,6 +136,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'date-add', text: 'To find the date a number of weeks from now, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What week number is it today?',

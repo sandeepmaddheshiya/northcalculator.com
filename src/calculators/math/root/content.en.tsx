@@ -112,6 +112,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'exponent', text: 'To raise a number to a power instead, use the {link}.' }],
   faqs: [
     {
       q: 'How do you simplify a square root?',

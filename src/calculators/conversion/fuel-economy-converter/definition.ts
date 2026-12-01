@@ -14,7 +14,13 @@ export const definition = quantityDefinition({
     'km per litre',
     'fuel consumption',
   ],
-  related: ['fuel-cost', 'unit-converter', 'volume-converter'],
+  related: [
+    'fuel-cost',
+    'volume-converter',
+    'length-converter',
+    'unit-converter',
+    'speed-converter',
+  ],
   examples: [
     {
       id: 'mpg',

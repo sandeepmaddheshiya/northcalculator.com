@@ -108,6 +108,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'resistors', text: 'To combine several resistors first, use the {link}.' },
+    { id: 'electricity-cost', text: 'To find what an appliance costs to run, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is Ohm’s law?',

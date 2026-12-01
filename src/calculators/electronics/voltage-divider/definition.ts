@@ -97,7 +97,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['resistors', 'ohms-law', 'rc-time-constant'],
+  related: ['resistors', 'ohms-law', 'wire-resistance', 'ratio', 'rc-time-constant'],
   examples: [
     {
       id: 'textbook',

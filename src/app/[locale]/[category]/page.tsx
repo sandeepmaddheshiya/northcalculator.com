@@ -13,6 +13,9 @@ import { buildMetadata } from '@/lib/seo/metadata';
 import { calculatorsFor, categoriesFor } from '@/calculators/registry';
 import { calculatorPath } from '@/calculators/paths';
 import { loadContent } from '@/calculators/content-loader';
+import { LinkedSentences } from '@/components/calc/LinkedSentences';
+import { Prose } from '@/components/content/Prose';
+import { HUB_GUIDES } from '@/content/linking';
 import { SITE } from '@/lib/site';
 
 export const dynamicParams = false;
@@ -67,6 +70,7 @@ export default async function CategoryHub({
       .map(async (c) => ({ def: c, content: (await loadContent(c.id, locale))! })),
   );
   const name = tc(cat.key);
+  const guide = HUB_GUIDES[locale]?.[cat.key];
   return (
     <main>
       <JsonLd
@@ -99,6 +103,16 @@ export default async function CategoryHub({
           </h1>
           <p className="mt-4 text-lg text-muted">{t(`intro.${cat.key}`)}</p>
         </header>
+        {guide && (
+          <section aria-labelledby="guide" className="mt-8 max-w-3xl">
+            <h2 id="guide" className="text-xl font-semibold">
+              {t('guideTitle')}
+            </h2>
+            <Prose className="mt-3">
+              <LinkedSentences items={guide} locale={locale} />
+            </Prose>
+          </section>
+        )}
         <ul className="mt-10 grid grid-cols-[minmax(0,1fr)] border-t border-line sm:grid-cols-2">
           {calcs.map(({ def, content }) => (
             <li

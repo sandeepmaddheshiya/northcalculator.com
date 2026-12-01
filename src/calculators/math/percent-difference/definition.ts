@@ -86,7 +86,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['percentage-change', 'percentage', 'average'],
+  related: ['percentage-change', 'percentage', 'percent-yield', 'average', 'ratio'],
   examples: [
     { id: 'balls', inputs: { mode: 'difference', a: 2.58, b: 2.61 }, expect: { result: 1.1561 } },
     { id: 'aluminium', inputs: { mode: 'error', a: 2.45, b: 2.7 }, expect: { result: 9.2593 } },

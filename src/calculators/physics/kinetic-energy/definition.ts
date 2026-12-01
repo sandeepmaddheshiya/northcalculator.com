@@ -129,7 +129,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['speed-distance-time', 'energy-converter', 'ohms-law'],
+  related: ['potential-energy', 'momentum', 'work-power', 'collision', 'energy-converter'],
   examples: [
     {
       id: 'athlete',

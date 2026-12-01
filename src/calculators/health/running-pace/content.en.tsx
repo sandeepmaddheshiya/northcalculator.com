@@ -147,6 +147,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'speed-distance-time', text: 'For trips that are not runs, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate my running pace?',

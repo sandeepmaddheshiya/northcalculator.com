@@ -81,7 +81,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['fraction', 'percentage', 'lcm-gcf'],
+  related: ['fraction', 'percentage', 'lcm-gcf', 'unit-price', 'slope'],
   examples: [
     { id: 'simplify', inputs: { mode: 'simplify', a: 15, b: 27 }, expect: { result: '5 : 9' } },
     { id: 'decimals', inputs: { mode: 'simplify', a: 4.8, b: 11.2 }, expect: { result: '3 : 7' } },

@@ -14,7 +14,7 @@ export const definition = quantityDefinition({
     'minutes to hours',
     'time units',
   ],
-  related: ['time', 'days-until', 'unit-converter'],
+  related: ['time', 'time-duration', 'days-until', 'data-converter', 'unit-converter'],
   examples: [
     { id: 'hours', inputs: { v: 1.5, from: 'h', to: 'min' }, expect: { result: 90 } },
     { id: 'week', inputs: { v: 1, from: 'wk', to: 'h' }, expect: { result: 168 } },

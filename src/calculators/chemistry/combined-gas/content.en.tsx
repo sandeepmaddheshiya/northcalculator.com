@@ -114,6 +114,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'ideal-gas', text: 'If you need the number of moles, use the {link}.' }],
   faqs: [
     {
       q: 'What is the combined gas law?',

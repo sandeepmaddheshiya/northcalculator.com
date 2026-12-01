@@ -121,7 +121,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['concrete', 'board-feet', 'pythagorean'],
+  related: ['board-feet', 'concrete', 'slope', 'pythagorean', 'fraction'],
   examples: [
     {
       id: 'house',

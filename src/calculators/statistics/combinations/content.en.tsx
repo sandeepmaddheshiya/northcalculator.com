@@ -96,6 +96,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'probability', text: 'To turn counts into chances, use the {link}.' }],
   faqs: [
     {
       q: 'What is the difference between a permutation and a combination?',

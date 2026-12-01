@@ -111,7 +111,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['unit-converter', 'percentage', 'loan'],
+  related: ['unit-converter', 'percentage-change', 'vat', 'discount', 'inflation'],
   examples: [
     {
       id: 'bank',

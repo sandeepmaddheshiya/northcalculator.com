@@ -114,6 +114,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'exponent', text: 'To go back from a logarithm to the number, use the {link}.' }],
   faqs: [
     {
       q: 'What is the difference between log and ln?',

@@ -106,6 +106,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'voltage-divider',
+      text: 'For the voltage between two resistors in series, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'How do I calculate resistors in parallel?',

@@ -106,7 +106,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['dice', 'percentage', 'average'],
+  related: ['dice', 'combinations', 'probability', 'sample-size', 'average'],
   examples: [
     {
       id: 'one',

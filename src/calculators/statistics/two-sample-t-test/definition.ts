@@ -108,7 +108,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['t-test', 'confidence-interval', 'standard-deviation'],
+  related: ['paired-t-test', 't-test', 'anova', 'chi-square', 'confidence-interval'],
   examples: [
     {
       id: 'sports',

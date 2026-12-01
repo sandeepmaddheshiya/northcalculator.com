@@ -85,7 +85,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['compound-interest', 'loan', 'percentage'],
+  related: ['compound-interest', 'loan', 'savings-goal', 'debt-payoff', 'percentage'],
   examples: [
     {
       id: 'loan',

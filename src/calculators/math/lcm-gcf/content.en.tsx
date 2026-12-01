@@ -133,6 +133,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'prime-factorization',
+      text: 'To see the prime factors behind the answer, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'What is the difference between LCM and GCF?',

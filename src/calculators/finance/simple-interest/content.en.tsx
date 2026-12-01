@@ -137,6 +137,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'compound-interest', text: 'If interest earns interest, use the {link}.' }],
   faqs: [
     {
       q: 'What is the formula for simple interest?',

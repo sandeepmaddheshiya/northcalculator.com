@@ -56,7 +56,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['root', 'fraction', 'scientific-calculator'],
+  related: ['linear-system', 'root', 'slope', 'projectile', 'scientific-calculator'],
   examples: [
     {
       id: 'rational',

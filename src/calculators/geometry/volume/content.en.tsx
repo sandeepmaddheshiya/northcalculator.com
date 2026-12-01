@@ -124,6 +124,11 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'surface-area', text: 'For total and side surface area, use the {link}.' },
+    { id: 'density', text: 'To turn a volume into a mass, use the {link}.' },
+    { id: 'volume-converter', text: 'To change the units of a volume, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate the volume of a cylinder?',

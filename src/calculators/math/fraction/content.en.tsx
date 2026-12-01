@@ -122,6 +122,13 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'ratio', text: 'To compare two amounts or scale a recipe up or down, use the {link}.' },
+    {
+      id: 'lcm-gcf',
+      text: 'If you only need the least common denominator, the {link} finds it on its own.',
+    },
+  ],
   faqs: [
     {
       q: 'How do I add fractions with different denominators?',

@@ -78,7 +78,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-23', note: 'First published.' }],
-  related: ['compound-interest', 'gpa'],
+  related: ['percentage-change', 'fraction', 'discount', 'ratio', 'percent-difference', 'tip'],
   examples: [
     { id: 'tip', inputs: { mode: 'of', a: 20, b: 64.5 }, expect: { result: 12.9 } },
     { id: 'raise', inputs: { mode: 'change', a: 80, b: 92 }, expect: { result: 15 } },

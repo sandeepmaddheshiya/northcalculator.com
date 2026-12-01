@@ -187,6 +187,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'bmr', text: 'To estimate the energy your body uses at rest, use the {link}.' }],
   faqs: [
     {
       q: 'What is a healthy BMI for adults?',

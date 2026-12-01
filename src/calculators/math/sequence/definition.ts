@@ -134,7 +134,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-12-01', note: 'First published.' }],
-  related: ['exponent', 'compound-interest', 'slope'],
+  related: ['compound-interest', 'exponent', 'lcm-gcf', 'average', 'linear-system'],
   examples: [
     {
       id: 'thirty',

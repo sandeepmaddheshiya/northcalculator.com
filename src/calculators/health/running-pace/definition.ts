@@ -146,7 +146,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['heart-rate', 'calorie', 'time'],
+  related: ['speed-distance-time', 'heart-rate', 'calories-burned', 'time', 'speed-converter'],
   examples: [
     {
       id: 'marathon',

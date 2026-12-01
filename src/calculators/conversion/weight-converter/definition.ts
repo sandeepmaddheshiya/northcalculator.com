@@ -14,7 +14,13 @@ export const definition = quantityDefinition({
     'stone to kg',
     'mass converter',
   ],
-  related: ['unit-converter', 'length-converter', 'bmi'],
+  related: [
+    'length-converter',
+    'volume-converter',
+    'temperature-converter',
+    'unit-converter',
+    'bmi',
+  ],
   examples: [
     { id: 'pound', inputs: { v: 1, from: 'lb', to: 'kg' }, expect: { result: 0.45359237 } },
     { id: 'ounce', inputs: { v: 1, from: 'oz', to: 'g' }, expect: { result: 28.349523125 } },

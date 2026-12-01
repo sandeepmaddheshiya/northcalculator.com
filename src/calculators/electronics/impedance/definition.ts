@@ -150,7 +150,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['reactance', 'ohms-law', 'capacitor'],
+  related: ['reactance', 'rl-circuit', 'capacitor', 'resistors', 'ohms-law'],
   examples: [
     {
       id: 'mains',

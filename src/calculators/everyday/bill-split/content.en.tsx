@@ -126,6 +126,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'tip', text: 'For the tip alone, use the {link}.' }],
   faqs: [
     {
       q: 'How do you split a bill fairly when people ordered different amounts?',

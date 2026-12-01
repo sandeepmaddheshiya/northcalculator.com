@@ -103,6 +103,13 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'pythagorean',
+      text: 'If you know two sides of a right triangle instead of two points, use the {link}.',
+    },
+    { id: 'linear-regression', text: 'To fit a line through many points, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I find the slope between two points?',

@@ -97,7 +97,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['percentage', 'tip', 'sales-tax'],
+  related: ['hours-worked', 'inflation', 'dti', 'percentage-change', 'business-days'],
   examples: [
     {
       id: 'hourly',

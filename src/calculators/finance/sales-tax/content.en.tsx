@@ -130,6 +130,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'vat', text: 'To add or remove VAT, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate sales tax?',

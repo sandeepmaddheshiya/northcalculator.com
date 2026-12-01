@@ -79,7 +79,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['combinations', 'probability', 'z-score'],
+  related: ['geometric', 'poisson', 'proportion-test', 'combinations', 'probability'],
   examples: [
     { id: 'workers', inputs: { n: 20, p: 0.41, x: 12 }, expect: { le: 0.973784920366 } },
     { id: 'catalog', inputs: { n: 100, p: 0.0142857142857, x: 2 }, expect: { eq: 0.246610798705 } },

@@ -19,6 +19,7 @@ import { buildToday } from '@/lib/build-date';
 import { Icon } from '@/components/ui/Icon';
 import { fill } from '@/lib/fill';
 import { absoluteUrl } from '@/lib/site';
+import { LinkedSentences } from './LinkedSentences';
 import { CalculatorIslandFor } from '@/calculators/islands';
 
 /** The template every calculator page follows (BRIEF §5). Server component; only the island hydrates. */
@@ -162,6 +163,12 @@ export async function CalculatorPage({ mod, locale }: { mod: CalculatorModule; l
 
             <h2 id="guidance">{t('sectionGuidance')}</h2>
             <Guidance />
+            {content.seeAlso && content.seeAlso.length > 0 && (
+              <>
+                <h3>{t('sectionSeeAlso')}</h3>
+                <LinkedSentences items={content.seeAlso} locale={locale} />
+              </>
+            )}
 
             <h2 id="faq">{t('sectionFaq')}</h2>
             <div className="divide-y divide-line border-y border-line">

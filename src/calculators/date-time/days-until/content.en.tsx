@@ -118,6 +118,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'date-difference', text: 'To count between two other dates, use the {link}.' }],
   faqs: [
     {
       q: 'How many days until Christmas?',

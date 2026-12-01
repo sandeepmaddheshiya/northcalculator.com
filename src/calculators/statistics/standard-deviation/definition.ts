@@ -73,7 +73,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['average', 'z-score', 'confidence-interval'],
+  related: ['average', 'z-score', 'percentile', 'confidence-interval', 'anova'],
   examples: [
     {
       id: 'ages',

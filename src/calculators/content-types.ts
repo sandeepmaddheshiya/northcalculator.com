@@ -30,6 +30,11 @@ export interface CalculatorContent {
   }[];
   /** Tips, common mistakes, when not to use it, regional differences. */
   Guidance: ComponentType;
+  /**
+   * Sentences that send readers to a better-fitting calculator (ADR-031). Each has one {link},
+   * replaced by a link whose text is the target calculator's name.
+   */
+  seeAlso?: readonly { id: string; text: string }[];
   /** 4–8 specific questions; answers are plain text (also used for FAQPage JSON-LD). */
   faqs: readonly { q: string; a: string }[];
   /** Short sample result for the OG image, from the default inputs. */

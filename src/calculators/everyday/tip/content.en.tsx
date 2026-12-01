@@ -114,6 +114,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'bill-split', text: 'To share a bill by what each person ordered, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate a tip quickly in my head?',

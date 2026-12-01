@@ -74,7 +74,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['pythagorean', 'triangle', 'scientific-calculator'],
+  related: ['triangle', 'pythagorean', 'arc-sector', 'slope', 'scientific-calculator'],
   examples: [
     {
       id: 'obtuse',

@@ -100,6 +100,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'volume', text: 'For the space inside, use the {link}.' }],
   faqs: [
     {
       q: 'How do I find the surface area of a cylinder?',

@@ -67,7 +67,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['binomial', 'probability', 'z-score'],
+  related: ['binomial', 'exponential', 'geometric', 'probability', 'expected-value'],
   examples: [
     { id: 'calls', inputs: { mean: 0.75, x: 1 }, expect: { gt: 0.173358532703 } },
     { id: 'email', inputs: { mean: 147, x: 160 }, expect: { eq: 0.0180313597923 } },

@@ -109,6 +109,11 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'time', text: 'To add or subtract lengths of time, use the {link}.' },
+    { id: 'hours-worked', text: 'For a time sheet with breaks and pay, use the {link}.' },
+    { id: 'date-difference', text: 'If the gap covers whole days, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate the time between two times?',

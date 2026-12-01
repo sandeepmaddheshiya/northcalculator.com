@@ -131,7 +131,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-12-01', note: 'First published.' }],
-  related: ['conduction', 'specific-heat', 'photon'],
+  related: ['conduction', 'photon', 'specific-heat', 'thermal-expansion', 'temperature-converter'],
   examples: [
     {
       id: 'person',

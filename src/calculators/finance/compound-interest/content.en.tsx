@@ -184,6 +184,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'savings-goal', text: 'To find the deposit that reaches a target, use the {link}.' },
+    { id: 'simple-interest', text: 'If interest is not added to the balance, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is the formula for compound interest?',

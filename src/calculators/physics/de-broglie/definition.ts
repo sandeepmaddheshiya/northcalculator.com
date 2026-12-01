@@ -137,7 +137,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],
-  related: ['photon', 'kinetic-energy', 'momentum'],
+  related: ['photon', 'momentum', 'relativity', 'wave', 'kinetic-energy'],
   examples: [
     {
       id: 'slow',

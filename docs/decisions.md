@@ -184,3 +184,10 @@ Short ADRs. Status: Proposed → Accepted (after owner approval) → Superseded.
 - **Context:** The owner, the sole reviewer, confirmed on 2026-12-01 that they have reviewed every calculator page published so far (174).
 - **Decision:** All 174 are marked reviewed by the owner, dated 2026-12-01, the day of the confirmation. Versions and `contentUpdated` stay the same, because a review that changes nothing is not a content update and must not re-date the sitemap. New calculators start as `pending`, including any new unit converter, whose status is shared in `quantity-page.ts`.
 - **Consequences:** The label is a statement by the owner and does not claim professional credentials. Health and finance pages would still benefit from a qualified reviewer. The About page states the cut-off date.
+
+## ADR-031: Internal linking rules
+
+- **Status:** Accepted 2026-12-01 (owner request)
+- **Context:** Every calculator was reachable from the home page and its category page, but 51 of 174 had no link from another calculator, 28 had one, and no page linked to another inside its text. New calculators linked to older ones and were rarely linked back.
+- **Decision:** Each calculator lists 5 or 6 related calculators, and at least three other calculators must link to it. A page may add `seeAlso` sentences with one `{link}` each, shown after the guidance, when another calculator fits better. Category pages have a short “Which one do you need?” guide (`src/content/linking.ts`). The home page features ten calculators under “Good places to start”, not “popular”, because that would be a claim about traffic. `src/calculators/linking.test.ts` enforces the rules.
+- **Consequences:** Adding a calculator means adding it to the related lists of at least three others. Link sentences describe only what the target does. Navigation links do not change a calculator's version or content date.

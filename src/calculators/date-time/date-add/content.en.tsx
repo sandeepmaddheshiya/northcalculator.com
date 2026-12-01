@@ -120,6 +120,13 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'date-difference',
+      text: 'To count the days between two dates you already know, use the {link}.',
+    },
+    { id: 'business-days', text: 'To skip weekends, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What date is 90 days from today?',

@@ -143,6 +143,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'calorie', text: 'To include your activity level, use the {link}.' }],
   faqs: [
     {
       q: 'What is a normal BMR?',

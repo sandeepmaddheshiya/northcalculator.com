@@ -134,6 +134,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'gpa', text: 'To work out the grade point average itself, use the {link}.' }],
   faqs: [
     {
       q: 'How do I convert CBSE CGPA to percentage?',

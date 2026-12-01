@@ -86,7 +86,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['percentage', 'scientific-calculator', 'average'],
+  related: ['lcm-gcf', 'ratio', 'percentage', 'rounding', 'prime-factorization'],
   examples: [
     { id: 'lcd', inputs: { an: 7, ad: 12, op: 'add', bn: 5, bd: 18 }, expect: { result: '31/36' } },
     {

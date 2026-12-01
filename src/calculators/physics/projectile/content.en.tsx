@@ -112,6 +112,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'free-fall', text: 'If it is simply dropped, use the {link}.' }],
   faqs: [
     {
       q: 'What angle gives the maximum range?',

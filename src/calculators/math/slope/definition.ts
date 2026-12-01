@@ -59,7 +59,14 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['pythagorean', 'quadratic', 'fraction'],
+  related: [
+    'pythagorean',
+    'linear-system',
+    'linear-regression',
+    'triangle',
+    'trigonometry',
+    'stairs',
+  ],
   examples: [
     { id: 'slope', inputs: { x1: -2, y1: -3, x2: -7, y2: 4 }, expect: { slope: '−7/5 = −1.4' } },
     {

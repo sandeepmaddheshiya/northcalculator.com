@@ -115,6 +115,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'random-number', text: 'For a number in any range you choose, use the {link}.' },
+    { id: 'probability', text: 'To work out the chance of an event, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is the most likely total with two dice?',

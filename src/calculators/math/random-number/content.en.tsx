@@ -126,6 +126,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'dice', text: 'For rolls of ordinary dice, use the {link}.' }],
   faqs: [
     {
       q: 'Is this random number generator truly random?',

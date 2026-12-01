@@ -128,6 +128,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'surface-area', text: 'For the outside of a solid shape, use the {link}.' },
+    { id: 'triangle', text: 'If you know all three sides of a triangle, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I find the area of a rectangle?',

@@ -54,7 +54,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['hours-worked', 'time', 'days-until'],
+  related: ['time', 'hours-worked', 'date-difference', 'time-zone', 'time-converter'],
   examples: [
     {
       id: 'day',

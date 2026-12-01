@@ -88,7 +88,13 @@ export const definition: CalculatorDefinition = {
     },
     { version: '1.0.0', date: '2026-11-26', note: 'First published.' },
   ],
-  related: ['two-sample-t-test', 'chi-square', 'standard-deviation'],
+  related: [
+    'two-sample-t-test',
+    'paired-t-test',
+    'chi-square',
+    'standard-deviation',
+    'linear-regression',
+  ],
   examples: [
     {
       id: 'nist',

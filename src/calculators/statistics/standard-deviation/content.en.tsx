@@ -124,6 +124,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'z-score', text: 'To see how far one value is from the mean, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate standard deviation by hand?',

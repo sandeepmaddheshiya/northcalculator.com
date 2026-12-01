@@ -65,7 +65,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['fraction', 'average', 'scientific-calculator'],
+  related: ['prime-factorization', 'fraction', 'ratio', 'sequence', 'root'],
   examples: [
     { id: 'gcf', inputs: { find: 'gcf', numbers: '54, 36' }, expect: { result: '18' } },
     { id: 'lcm', inputs: { find: 'lcm', numbers: '15, 18' }, expect: { result: '90' } },

@@ -14,7 +14,14 @@ export const definition = quantityDefinition({
     'imperial gallon',
     'cooking measurements',
   ],
-  related: ['unit-converter', 'fuel-cost', 'weight-converter'],
+  related: [
+    'volume',
+    'weight-converter',
+    'length-converter',
+    'fuel-economy-converter',
+    'unit-converter',
+    'flow-rate',
+  ],
   examples: [
     { id: 'gallon', inputs: { v: 1, from: 'gal_us', to: 'l' }, expect: { result: 3.785411784 } },
     { id: 'imperial', inputs: { v: 1, from: 'gal_uk', to: 'l' }, expect: { result: 4.54609 } },

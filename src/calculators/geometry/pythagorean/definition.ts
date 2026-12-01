@@ -74,7 +74,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['area', 'root', 'scientific-calculator'],
+  related: ['triangle', 'slope', 'root', 'area', 'trigonometry'],
   examples: [
     { id: 'hyp', inputs: { find: 'c', a: 3, b: 4 }, expect: { result: 5, area: 6 } },
     { id: 'leg', inputs: { find: 'leg', a: 5, b: 13 }, expect: { result: 12 } },

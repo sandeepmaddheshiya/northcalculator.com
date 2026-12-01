@@ -191,6 +191,16 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'percentage-change',
+      text: 'To measure growth or a drop from an old value to a new one, use the {link}.',
+    },
+    {
+      id: 'discount',
+      text: 'For a sale price, with more than one offer if needed, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'How do I calculate a percentage of a number in my head?',

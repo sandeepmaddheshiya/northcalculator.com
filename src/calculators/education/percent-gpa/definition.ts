@@ -74,7 +74,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['gpa', 'grade', 'test-score'],
+  related: ['gpa', 'cgpa', 'grade', 'test-score', 'percentage'],
   examples: [
     {
       id: 'collegeBoard',

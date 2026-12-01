@@ -126,6 +126,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'acceleration', text: 'If the speed changes along the way, use the {link}.' },
+    { id: 'running-pace', text: 'For pace per mile or kilometer, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is the formula for speed?',

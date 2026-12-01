@@ -90,7 +90,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['random-number', 'percentage', 'average'],
+  related: ['random-number', 'probability', 'expected-value', 'combinations', 'average'],
   examples: [
     { id: 'two', inputs: { dice: 2, sides: '6' }, expect: { range: '2–12', expected: 7 } },
     {

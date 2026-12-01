@@ -109,7 +109,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['loan', 'sales-tax', 'mortgage'],
+  related: ['loan', 'sales-tax', 'debt-payoff', 'dti', 'depreciation'],
   examples: [
     { id: 'payment', inputs: { price: 31885, rate: 2.9, term: '60' }, expect: { payment: 571.52 } },
     {

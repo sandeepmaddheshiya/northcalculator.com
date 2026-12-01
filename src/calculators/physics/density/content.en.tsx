@@ -133,6 +133,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'buoyancy', text: 'To see whether something floats, use the {link}.' }],
   faqs: [
     {
       q: 'How do you calculate density?',

@@ -107,7 +107,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['ideal-gas', 'specific-heat', 'ph'],
+  related: ['nernst', 'arrhenius', 'vapor-pressure', 'specific-heat', 'carnot'],
   examples: [
     {
       id: 'boiling',

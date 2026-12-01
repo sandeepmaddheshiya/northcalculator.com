@@ -108,6 +108,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'triangle',
+      text: 'To solve a triangle from its three sides, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'What are sin, cos and tan?',

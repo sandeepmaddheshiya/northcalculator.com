@@ -69,7 +69,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['percentage', 'unit-converter'],
+  related: ['exponent', 'logarithm', 'trigonometry', 'fraction', 'quadratic'],
   examples: [
     { id: 'order', inputs: { expr: '18 ÷ 6 + 4(5 − 2)' }, expect: { result: 15 } },
     {

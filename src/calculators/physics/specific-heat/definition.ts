@@ -145,7 +145,13 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['temperature-converter', 'energy-converter', 'density'],
+  related: [
+    'thermal-expansion',
+    'conduction',
+    'temperature-converter',
+    'carnot',
+    'thermal-radiation',
+  ],
   examples: [
     {
       id: 'water',

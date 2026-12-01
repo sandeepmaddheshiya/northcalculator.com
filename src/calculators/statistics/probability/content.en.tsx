@@ -123,6 +123,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'combinations', text: 'To count the outcomes first, use the {link}.' }],
   faqs: [
     {
       q: 'What does independent mean in probability?',

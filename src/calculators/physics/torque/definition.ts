@@ -66,7 +66,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['force', 'work-power', 'trigonometry'],
+  related: ['force', 'work-power', 'centripetal', 'acceleration', 'trigonometry'],
   examples: [
     { id: 'door', inputs: { force: 40, distance: 0.8, angle: 90 }, expect: { torque: 32 } },
     {

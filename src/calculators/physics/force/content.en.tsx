@@ -126,6 +126,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'gravitation', text: 'For the pull between two masses, use the {link}.' }],
   faqs: [
     {
       q: 'What is Newton’s second law?',

@@ -134,6 +134,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'date-difference', text: 'To include weekends, use the {link}.' }],
   faqs: [
     {
       q: 'How many working days are in a year?',

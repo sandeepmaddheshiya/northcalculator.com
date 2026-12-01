@@ -99,6 +99,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'lcm-gcf', text: 'To find what two or more numbers have in common, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I find the prime factorization of a number?',

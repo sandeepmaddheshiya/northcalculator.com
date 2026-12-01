@@ -112,6 +112,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'buffer', text: 'For a weak acid mixed with its salt, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate pH from concentration?',

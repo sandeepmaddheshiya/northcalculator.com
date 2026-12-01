@@ -100,7 +100,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['percentage', 'sales-tax', 'tip'],
+  related: ['percentage-change', 'sales-tax', 'unit-price', 'margin', 'percentage'],
   examples: [
     {
       id: 'shirt',

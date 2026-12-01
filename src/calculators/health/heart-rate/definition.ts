@@ -70,7 +70,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['running-pace', 'calorie', 'bmi'],
+  related: ['running-pace', 'calories-burned', 'calorie', 'bmr', 'age'],
   examples: [
     { id: 'aha', inputs: { age: 35, formula: 'aha' }, expect: { max: 185, target: '93–157 bpm' } },
     { id: 'older', inputs: { age: 65, formula: 'tanaka' }, expect: { max: 163 } },

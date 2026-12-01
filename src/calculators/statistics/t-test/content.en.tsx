@@ -135,6 +135,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'two-sample-t-test', text: 'To compare two separate groups, use the {link}.' },
+    { id: 'paired-t-test', text: 'For before-and-after data, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate a one-sample t statistic?',

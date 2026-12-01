@@ -149,6 +149,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'fuel-economy-converter', text: 'To change mpg to L/100 km, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate the gas cost of a trip?',

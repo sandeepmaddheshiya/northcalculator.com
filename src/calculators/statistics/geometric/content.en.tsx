@@ -109,6 +109,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'binomial', text: 'To count successes in a fixed number of trials, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate a geometric probability?',

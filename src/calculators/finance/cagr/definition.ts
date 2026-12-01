@@ -76,7 +76,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['compound-interest', 'percentage', 'simple-interest'],
+  related: ['roi', 'compound-interest', 'percentage-change', 'inflation', 'savings-goal'],
   examples: [
     { id: 'stock', inputs: { start: 13000, end: 132293.49, years: 20 }, expect: { cagr: 12.3 } },
     {

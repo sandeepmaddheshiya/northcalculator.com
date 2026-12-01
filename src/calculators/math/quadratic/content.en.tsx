@@ -107,6 +107,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'linear-system', text: 'For two or three equations without squares, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is the quadratic formula?',

@@ -118,6 +118,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'potential-energy', text: 'For energy stored by height, use the {link}.' }],
   faqs: [
     {
       q: 'What is the formula for kinetic energy?',

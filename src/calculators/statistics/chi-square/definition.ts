@@ -117,7 +117,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['probability', 'binomial', 'two-sample-t-test'],
+  related: ['anova', 'proportion-test', 'probability', 'binomial', 'two-sample-t-test'],
   examples: [
     {
       id: 'streaming',

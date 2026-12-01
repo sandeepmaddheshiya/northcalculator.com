@@ -142,6 +142,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'final-grade', text: 'To find the score you need on a final exam, use the {link}.' },
+    { id: 'gpa', text: 'To combine grades from several courses, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate my weighted grade?',

@@ -73,7 +73,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['date-add', 'age'],
+  related: ['date-add', 'days-until', 'age', 'business-days', 'week-number'],
   examples: [
     {
       id: 'year',

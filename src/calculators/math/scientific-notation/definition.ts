@@ -67,7 +67,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['rounding', 'exponent', 'scientific-calculator'],
+  related: ['exponent', 'rounding', 'logarithm', 'scientific-calculator', 'data-converter'],
   examples: [
     { id: 'small', inputs: { value: '0.0052' }, expect: { scientific: '5.2 × 10⁻³' } },
     {

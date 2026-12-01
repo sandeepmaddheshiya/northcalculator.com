@@ -81,6 +81,7 @@
       "shareTitle": "Shareable to the digit",
       "shareBody": "The page address carries your inputs, so a bookmarked or shared link reopens the exact same result."
     },
+    "startTitle": "Good places to start",
     "categoriesTitle": "Browse by subject",
     "comingTitle": "Calculators are being added",
     "comingBody": "The first calculators are being built and checked against their sources. Each one is published only when its formula, tests and explanation are complete.",
@@ -129,6 +130,7 @@
     "sectionHow": "How it works",
     "sectionExamples": "Worked examples",
     "sectionGuidance": "Using this calculator well",
+    "sectionSeeAlso": "When another calculator fits better",
     "sectionFaq": "Frequently asked questions",
     "sectionSources": "Sources and methodology",
     "sectionRelated": "Related calculators",
@@ -165,6 +167,7 @@
   },
   "categoryHub": {
     "title": "{name} calculators",
+    "guideTitle": "Which one do you need?",
     "intro": {
       "finance": "Work out loan and mortgage payments, see how savings and investments grow, and check what a rate or a fee really costs. Every finance calculator shows the formula it uses, the steps with your numbers, and the official or textbook source behind it. Amounts are calculated in exact cents, and nothing you type leaves your device.",
       "math": "Percentages, fractions, averages and a full scientific calculator, each showing the working step by step. These tools are built for checking homework, invoices and everyday sums: type in your numbers, see the answer immediately, and see exactly how it was reached.",

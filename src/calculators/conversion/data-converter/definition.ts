@@ -14,7 +14,7 @@ export const definition = quantityDefinition({
     'bytes',
     'binary prefixes',
   ],
-  related: ['unit-converter', 'scientific-notation', 'exponent'],
+  related: ['unit-converter', 'scientific-notation', 'time-converter', 'exponent', 'rounding'],
   examples: [
     { id: 'drive', inputs: { v: 1, from: 'tb', to: 'tib' }, expect: { result: 0.909494701773 } },
     { id: 'gib', inputs: { v: 1, from: 'gib', to: 'byte' }, expect: { result: 1073741824 } },

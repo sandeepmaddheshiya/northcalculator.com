@@ -72,7 +72,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['dilution', 'logarithm', 'molar-mass'],
+  related: ['buffer', 'molarity', 'dilution', 'logarithm', 'nernst'],
   examples: [
     { id: 'stomach', inputs: { known: 'h', value: 0.0012 }, expect: { ph: 2.9208 } },
     { id: 'base', inputs: { known: 'oh', value: 0.0125 }, expect: { poh: 1.9031, ph: 12.0969 } },

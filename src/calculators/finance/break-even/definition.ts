@@ -92,7 +92,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['margin', 'roi', 'percentage'],
+  related: ['margin', 'roi', 'npv', 'depreciation', 'percentage-change'],
   examples: [
     {
       id: 'hicks',

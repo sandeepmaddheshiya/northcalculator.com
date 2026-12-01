@@ -101,7 +101,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['gpa', 'percentage', 'grade'],
+  related: ['gpa', 'percent-gpa', 'percentage', 'test-score', 'grade'],
   examples: [
     { id: 'direct', inputs: { mode: 'cgpa', cgpa: 9.6 }, expect: { percent: 91.2 } },
     {

@@ -79,7 +79,14 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['date-difference', 'date-add', 'unit-converter'],
+  related: [
+    'time-duration',
+    'hours-worked',
+    'time-converter',
+    'date-add',
+    'speed-distance-time',
+    'time-zone',
+  ],
   examples: [
     { id: 'add', inputs: {}, expect: { result: '4 h 15 min', hours: 4.25 } },
     {

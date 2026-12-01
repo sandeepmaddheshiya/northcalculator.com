@@ -70,7 +70,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['exponent', 'scientific-calculator', 'compound-interest'],
+  related: ['exponent', 'scientific-notation', 'ph', 'half-life', 'scientific-calculator'],
   examples: [
     { id: 'common', inputs: { x: 1000, baseKind: '10' }, expect: { result: 3 } },
     { id: 'custom', inputs: { x: 25, baseKind: 'custom', b: 5 }, expect: { result: 2 } },

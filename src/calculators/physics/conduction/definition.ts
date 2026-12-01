@@ -117,7 +117,13 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['specific-heat', 'energy-converter', 'electricity-cost'],
+  related: [
+    'thermal-radiation',
+    'specific-heat',
+    'thermal-expansion',
+    'carnot',
+    'energy-converter',
+  ],
   examples: [
     {
       id: 'icebox',

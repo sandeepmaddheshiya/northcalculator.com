@@ -133,6 +133,11 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'days-until', text: 'To count down from today, use the {link}.' },
+    { id: 'business-days', text: 'To count working days only, use the {link}.' },
+    { id: 'age', text: 'For an exact age in years, months and days, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate the number of days between two dates?',

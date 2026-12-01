@@ -130,7 +130,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['ohms-law', 'reactance', 'electricity-cost'],
+  related: ['ohms-law', 'impedance', 'electricity-cost', 'wire-resistance', 'ratio'],
   examples: [
     {
       id: 'charger',

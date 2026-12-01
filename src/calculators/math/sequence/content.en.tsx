@@ -127,6 +127,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'compound-interest', text: 'For savings that grow by a fixed rate, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I find the nth term of an arithmetic sequence?',

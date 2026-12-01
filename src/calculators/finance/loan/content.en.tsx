@@ -181,6 +181,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'auto-loan', text: 'For a car, with trade-in and sales tax, use the {link}.' },
+    { id: 'debt-payoff', text: 'To plan paying off several debts, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is EMI and how is it calculated?',

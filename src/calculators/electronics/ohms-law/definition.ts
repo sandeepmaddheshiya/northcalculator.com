@@ -78,7 +78,13 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['electricity-cost', 'power-converter', 'kinetic-energy'],
+  related: [
+    'resistors',
+    'voltage-divider',
+    'wire-resistance',
+    'electricity-cost',
+    'power-converter',
+  ],
   examples: [
     { id: 'headlight', inputs: { known: 'vi', v: 12, i: 2.5 }, expect: { result: 4.8, p: 30 } },
     {

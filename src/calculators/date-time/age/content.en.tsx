@@ -150,6 +150,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'date-difference',
+      text: 'For a plain count of days between any two dates, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'How do I calculate my exact age?',

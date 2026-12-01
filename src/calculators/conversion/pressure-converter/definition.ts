@@ -14,7 +14,7 @@ export const definition = quantityDefinition({
     'tyre pressure',
     'atmospheres',
   ],
-  related: ['unit-converter', 'temperature-converter', 'weight-converter'],
+  related: ['pressure', 'temperature-converter', 'ideal-gas', 'unit-converter', 'combined-gas'],
   examples: [
     { id: 'tyre', inputs: { v: 32, from: 'psi', to: 'kpa' }, expect: { result: 220.632233381 } },
     { id: 'atm', inputs: { v: 1, from: 'atm', to: 'psi' }, expect: { result: 14.6959487755 } },

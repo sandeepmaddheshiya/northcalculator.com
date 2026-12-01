@@ -115,7 +115,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['volume', 'area', 'volume-converter'],
+  related: ['volume', 'area', 'stairs', 'board-feet', 'volume-converter'],
   examples: [
     {
       id: 'sidewalk',

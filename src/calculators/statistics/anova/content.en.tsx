@@ -115,6 +115,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'two-sample-t-test', text: 'For just two groups, use the {link}.' }],
   faqs: [
     {
       q: 'How do I calculate a one-way ANOVA by hand?',

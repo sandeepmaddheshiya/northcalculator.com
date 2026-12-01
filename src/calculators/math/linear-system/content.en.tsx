@@ -103,6 +103,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'quadratic', text: 'For a single equation with an x² term, use the {link}.' }],
   faqs: [
     {
       q: 'How do I solve a system of two equations?',

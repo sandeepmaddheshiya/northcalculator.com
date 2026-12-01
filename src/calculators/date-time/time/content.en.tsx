@@ -126,6 +126,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'time-duration', text: 'To find the time between two clock readings, use the {link}.' },
+    { id: 'hours-worked', text: 'To total a week of shifts with breaks, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I add hours and minutes?',

@@ -109,6 +109,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'arc-sector', text: 'For part of a circle, use the {link}.' }],
   faqs: [
     {
       q: 'How do I find the circumference of a circle?',

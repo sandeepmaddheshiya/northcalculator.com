@@ -11,6 +11,8 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { graph, operator, organization, website } from '@/lib/seo/jsonld';
 import { calculatorsFor, categoriesFor } from '@/calculators/registry';
 import { loadContent } from '@/calculators/content-loader';
+import { calculatorPath } from '@/calculators/paths';
+import { START_HERE } from '@/content/linking';
 import { runCalculator } from '@/calculators/run';
 
 /** Worked samples under the universal input, computed at build time by each calculator. */
@@ -64,6 +66,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const names: Record<string, string> = Object.fromEntries(
     await Promise.all(
       calcs.map(async (c) => [c.id, (await loadContent(c.id, locale))!.name] as const),
+    ),
+  );
+
+  const start = START_HERE.flatMap((id) => calcs.filter((c) => c.id === id));
+  const promises: Record<string, string> = Object.fromEntries(
+    await Promise.all(
+      start.map(async (c) => [c.id, (await loadContent(c.id, locale))!.promise] as const),
     ),
   );
 
@@ -133,6 +142,26 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </section>
 
       <Container className="py-14">
+        {start.length > 0 && (
+          <section aria-labelledby="start" className="mb-14">
+            <h2 id="start" className="text-2xl font-semibold">
+              {t('startTitle')}
+            </h2>
+            <ul className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-x-10 gap-y-5 sm:grid-cols-2">
+              {start.map((c) => (
+                <li key={c.id}>
+                  <Link
+                    href={calculatorPath(c, locale)}
+                    className="text-lg font-semibold hover:text-brand"
+                  >
+                    {names[c.id]}
+                  </Link>
+                  <p className="text-muted">{promises[c.id]}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         {categories.length > 0 ? (
           <section aria-labelledby="browse">
             <h2 id="browse" className="text-2xl font-semibold">

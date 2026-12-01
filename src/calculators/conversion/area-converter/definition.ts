@@ -14,7 +14,7 @@ export const definition = quantityDefinition({
     'land area',
     'floor area',
   ],
-  related: ['unit-converter', 'length-converter', 'volume-converter'],
+  related: ['area', 'length-converter', 'volume-converter', 'unit-converter', 'surface-area'],
   examples: [
     { id: 'acre', inputs: { v: 1, from: 'acre', to: 'm2' }, expect: { result: 4046.8564224 } },
     { id: 'hectare', inputs: { v: 1, from: 'ha', to: 'acre' }, expect: { result: 2.47105381467 } },

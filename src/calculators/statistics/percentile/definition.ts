@@ -72,7 +72,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['average', 'z-score', 'linear-regression'],
+  related: ['z-score', 'standard-deviation', 'average', 'test-score', 'linear-regression'],
   examples: [
     { id: 'nist', inputs: { p: 90, x: 95.15 }, expect: { value: 95.19807 } },
     {

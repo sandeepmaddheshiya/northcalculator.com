@@ -125,6 +125,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'fraction', text: 'To add or multiply parts of a whole, use the {link}.' },
+    { id: 'unit-price', text: 'To compare two package sizes by price, the {link} is quicker.' },
+  ],
   faqs: [
     {
       q: 'How do you simplify a ratio?',

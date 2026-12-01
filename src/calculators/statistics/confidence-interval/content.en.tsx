@@ -120,6 +120,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'sample-size', text: 'To plan how much data to collect, use the {link}.' }],
   faqs: [
     {
       q: 'What does a 95% confidence interval mean?',

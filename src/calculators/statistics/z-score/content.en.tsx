@@ -106,6 +106,9 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'percentile', text: 'For the percentile of a value in a list of data, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is a good z-score?',

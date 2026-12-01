@@ -96,7 +96,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['ideal-gas', 'pressure-converter', 'temperature-converter'],
+  related: ['ideal-gas', 'pressure-converter', 'temperature-converter', 'molarity', 'pressure'],
   examples: [
     {
       id: 'pressure',

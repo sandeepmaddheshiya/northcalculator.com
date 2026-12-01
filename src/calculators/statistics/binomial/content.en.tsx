@@ -100,6 +100,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'geometric', text: 'To find how long until the first success, use the {link}.' },
+    { id: 'poisson', text: 'For events counted over time or space, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is the binomial probability formula?',

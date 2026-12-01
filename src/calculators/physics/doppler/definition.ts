@@ -72,7 +72,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['wave', 'speed-distance-time', 'speed-converter'],
+  related: ['wave', 'relativity', 'speed-converter', 'refraction', 'speed-distance-time'],
   examples: [
     {
       id: 'approach',

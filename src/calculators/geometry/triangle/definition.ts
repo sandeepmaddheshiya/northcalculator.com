@@ -57,7 +57,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['pythagorean', 'area', 'circle'],
+  related: ['pythagorean', 'trigonometry', 'area', 'arc-sector', 'slope'],
   examples: [
     { id: 'heron', inputs: { a: 10, b: 15, c: 7 }, expect: { area: 29.3938769134, perimeter: 32 } },
     { id: 'corral', inputs: { a: 5, b: 4, c: 7 }, expect: { area: 9.79795897113 } },

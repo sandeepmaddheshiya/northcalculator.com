@@ -88,7 +88,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['gravitation', 'force', 'ohms-law'],
+  related: ['electric-potential', 'magnetic-force', 'gravitation', 'force', 'capacitor'],
   examples: [
     {
       id: 'hydrogen',

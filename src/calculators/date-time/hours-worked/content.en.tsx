@@ -134,6 +134,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'time-duration', text: 'For a single start and finish time, the {link} is simpler.' },
+    { id: 'salary', text: 'To turn an hourly rate into a yearly figure, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate hours worked?',

@@ -123,6 +123,13 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'standard-deviation',
+      text: 'To measure how spread out the numbers are, use the {link}.',
+    },
+    { id: 'grade', text: 'For marks that carry different weights, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What is the difference between mean, median and mode?',

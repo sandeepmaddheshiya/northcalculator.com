@@ -123,6 +123,13 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'percent-difference',
+      text: 'If neither number comes first, the {link} compares them evenly.',
+    },
+    { id: 'cagr', text: 'For growth spread over several years, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I calculate a percentage increase?',

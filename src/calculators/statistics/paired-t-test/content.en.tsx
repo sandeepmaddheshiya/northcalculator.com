@@ -127,6 +127,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'two-sample-t-test', text: 'If the two groups are unrelated, use the {link}.' }],
   faqs: [
     {
       q: 'How do I do a paired t-test?',

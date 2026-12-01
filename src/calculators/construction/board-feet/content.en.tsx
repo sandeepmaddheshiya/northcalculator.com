@@ -104,6 +104,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'unit-price', text: 'To compare prices per unit, use the {link}.' }],
   faqs: [
     {
       q: 'How do you calculate board feet?',

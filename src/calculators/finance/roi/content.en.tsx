@@ -121,6 +121,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'cagr', text: 'For the yearly growth between two values, use the {link}.' }],
   faqs: [
     {
       q: 'How do you calculate ROI?',

@@ -99,7 +99,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['salary', 'time', 'time-duration'],
+  related: ['time-duration', 'time', 'salary', 'business-days', 'time-zone'],
   examples: [
     { id: 'week', inputs: { days: WEEK, rate: 20 }, expect: { hours: 40, pay: 800 } },
     {

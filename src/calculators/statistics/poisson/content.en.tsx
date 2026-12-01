@@ -96,6 +96,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'exponential', text: 'For the waiting time between events, use the {link}.' }],
   faqs: [
     {
       q: 'When should I use the Poisson distribution?',

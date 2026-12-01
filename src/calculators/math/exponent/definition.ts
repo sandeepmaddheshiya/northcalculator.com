@@ -63,7 +63,14 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['root', 'logarithm', 'scientific-notation'],
+  related: [
+    'root',
+    'logarithm',
+    'scientific-notation',
+    'sequence',
+    'scientific-calculator',
+    'data-converter',
+  ],
   examples: [
     { id: 'negative', inputs: { base: 4, power: '-2' }, expect: { result: 0.0625, exact: '1/16' } },
     {

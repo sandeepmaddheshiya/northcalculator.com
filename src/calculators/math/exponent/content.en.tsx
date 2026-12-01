@@ -111,6 +111,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'root', text: 'To undo a power, use the {link}.' },
+    { id: 'logarithm', text: 'To find an unknown exponent, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'What does a negative exponent mean?',

@@ -88,7 +88,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['bmr', 'bmi'],
+  related: ['bmr', 'bmi', 'calories-burned', 'running-pace', 'energy-converter'],
   examples: [
     {
       id: 'office',

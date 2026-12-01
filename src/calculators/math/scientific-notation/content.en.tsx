@@ -115,6 +115,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'rounding',
+      text: 'To round to decimal places instead of writing powers of ten, use the {link}.',
+    },
+  ],
   faqs: [
     {
       q: 'How do you write a number in scientific notation?',

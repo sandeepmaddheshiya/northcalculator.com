@@ -136,6 +136,10 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    { id: 'paired-t-test', text: 'If the two samples are matched pairs, use the {link}.' },
+    { id: 'anova', text: 'For three or more groups, use the {link}.' },
+  ],
   faqs: [
     {
       q: 'How do I do a two-sample t-test?',

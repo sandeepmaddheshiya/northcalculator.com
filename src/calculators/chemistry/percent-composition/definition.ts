@@ -97,7 +97,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-25', note: 'First published.' }],
-  related: ['molar-mass', 'molarity', 'percent-yield'],
+  related: ['empirical-formula', 'molar-mass', 'percent-yield', 'percentage', 'concentration'],
   examples: [
     {
       id: 'aspirin',

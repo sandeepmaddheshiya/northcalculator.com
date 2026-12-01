@@ -130,6 +130,12 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [
+    {
+      id: 'discount',
+      text: 'To compare prices after a percentage off, work out each with the {link} first.',
+    },
+  ],
   faqs: [
     {
       q: 'How do you calculate unit price?',

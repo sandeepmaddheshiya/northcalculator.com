@@ -84,7 +84,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['ohms-law', 'electricity-cost', 'fraction'],
+  related: ['ohms-law', 'voltage-divider', 'wire-resistance', 'impedance', 'fraction'],
   examples: [
     {
       id: 'parallel',

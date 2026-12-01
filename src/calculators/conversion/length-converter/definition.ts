@@ -14,7 +14,13 @@ export const definition = quantityDefinition({
     'metric length',
     'distance converter',
   ],
-  related: ['unit-converter', 'weight-converter', 'volume-converter'],
+  related: [
+    'area-converter',
+    'volume-converter',
+    'weight-converter',
+    'unit-converter',
+    'speed-converter',
+  ],
   examples: [
     { id: 'inch', inputs: { v: 1, from: 'in', to: 'cm' }, expect: { result: 2.54 } },
     { id: 'mile', inputs: { v: 1, from: 'mi', to: 'km' }, expect: { result: 1.609344 } },

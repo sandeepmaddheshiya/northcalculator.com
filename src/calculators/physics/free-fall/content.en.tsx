@@ -114,6 +114,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'projectile', text: 'If the object is thrown at an angle, use the {link}.' }],
   faqs: [
     {
       q: 'How long does it take to fall from a height?',

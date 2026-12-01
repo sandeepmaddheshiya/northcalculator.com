@@ -132,7 +132,13 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['unit-converter', 'tip', 'unit-price'],
+  related: [
+    'fuel-economy-converter',
+    'unit-price',
+    'bill-split',
+    'speed-distance-time',
+    'volume-converter',
+  ],
   examples: [
     {
       id: 'trip',

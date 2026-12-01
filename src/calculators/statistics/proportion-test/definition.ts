@@ -105,7 +105,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-26', note: 'First published.' }],
-  related: ['confidence-interval', 'binomial', 'sample-size'],
+  related: ['confidence-interval', 'sample-size', 'binomial', 'chi-square', 'z-score'],
   examples: [
     {
       id: 'shampoo',

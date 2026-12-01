@@ -102,6 +102,7 @@ export const content: CalculatorContent = {
       </li>
     </ul>
   ),
+  seeAlso: [{ id: 'circle', text: 'For the whole circle, use the {link}.' }],
   faqs: [
     {
       q: 'How do I find the arc length?',

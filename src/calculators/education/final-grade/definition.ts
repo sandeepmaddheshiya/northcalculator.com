@@ -73,7 +73,7 @@ export const definition: CalculatorDefinition = {
   draftedWith: 'ai-assisted',
   version: '1.0.0',
   changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
-  related: ['grade', 'gpa', 'percentage'],
+  related: ['grade', 'test-score', 'gpa', 'percentage', 'average'],
   examples: [
     { id: 'a', inputs: { current: 86, target: 90, weight: 30 }, expect: { needed: 99.3333 } },
     { id: 'b', inputs: { current: 86, target: 80, weight: 30 }, expect: { needed: 66 } },
