@@ -24,6 +24,7 @@ const ISLANDS: Record<string, ComponentType<IslandProps>> = {
   'paired-t-test': dynamic(() => import('../statistics/paired-t-test/Island')),
   exponential: dynamic(() => import('../statistics/exponential/Island')),
   anova: dynamic(() => import('../statistics/anova/Island')),
+  geometric: dynamic(() => import('../statistics/geometric/Island')),
 };
 
 export default function Islands({ id, ...props }: IslandProps & { id: string }) {

@@ -78,7 +78,7 @@ export const content: CalculatorContent = {
   examples: [
     {
       id: 'nist',
-      title: 'Resistor readings at three temperatures, five per group (NIST)',
+      title: 'Change in resistance at three temperatures, five resistors each (NIST)',
       body: (r, fmt) => (
         <p>
           Group means 5.34, 7.72 and 8.56 give F = <strong>{fmt.sig(o(r, 'f'), 3)}</strong> on 2 and

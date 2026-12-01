@@ -39,6 +39,7 @@ const ISLANDS: Record<string, ComponentType<IslandProps>> = {
   carnot: dynamic(() => import('../physics/carnot/Island')),
   'magnetic-force': dynamic(() => import('../physics/magnetic-force/Island')),
   'thermal-expansion': dynamic(() => import('../physics/thermal-expansion/Island')),
+  'thermal-radiation': dynamic(() => import('../physics/thermal-radiation/Island')),
 };
 
 export default function Islands({ id, ...props }: IslandProps & { id: string }) {

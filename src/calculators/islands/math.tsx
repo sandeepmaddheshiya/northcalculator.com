@@ -26,6 +26,7 @@ const ISLANDS: Record<string, ComponentType<IslandProps>> = {
   trigonometry: dynamic(() => import('../math/trigonometry/Island')),
   'linear-system': dynamic(() => import('../math/linear-system/Island')),
   'prime-factorization': dynamic(() => import('../math/prime-factorization/Island')),
+  sequence: dynamic(() => import('../math/sequence/Island')),
 };
 
 export default function Islands({ id, ...props }: IslandProps & { id: string }) {

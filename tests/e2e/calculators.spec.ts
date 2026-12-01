@@ -175,6 +175,9 @@ const CALCULATORS = [
   ['/en/statistics/anova-calculator', 'Critical value of F'],
   ['/en/physics/thermal-expansion-calculator', 'Change (%)'],
   ['/en/chemistry/beer-lambert-law-calculator', 'Light absorbed (%)'],
+  ['/en/math/sequence-calculator', 'Sum of the first n terms'],
+  ['/en/physics/stefan-boltzmann-law-calculator', 'Peak wavelength (µm)'],
+  ['/en/statistics/geometric-distribution-calculator', 'P(X > x), more than x'],
 ] as const;
 
 const snapshot = JSON.parse(

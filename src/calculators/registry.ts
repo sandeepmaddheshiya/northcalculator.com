@@ -172,6 +172,9 @@ import { vaporPressure } from './chemistry/vapor-pressure';
 import { anova } from './statistics/anova';
 import { thermalExpansion } from './physics/thermal-expansion';
 import { beerLambert } from './chemistry/beer-lambert';
+import { sequence } from './math/sequence';
+import { thermalRadiation } from './physics/thermal-radiation';
+import { geometric } from './statistics/geometric';
 
 /**
  * Central registry: one line per calculator module (each folder's index.ts).
@@ -349,6 +352,9 @@ export const MODULES: readonly CalculatorModule[] = [
   anova,
   thermalExpansion,
   beerLambert,
+  sequence,
+  thermalRadiation,
+  geometric,
   fuelCost,
 ];
 
