@@ -93,6 +93,7 @@ export default function SearchDialog({
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-40 bg-[#08101c]/40" />
         <Dialog.Content
+          data-clarity-mask="True"
           className="fixed inset-x-0 top-0 z-50 mx-auto w-full max-w-2xl border-line bg-surface shadow-2xl sm:top-[10vh] sm:rounded-lg sm:border"
           onOpenAutoFocus={(e) => {
             e.preventDefault();

@@ -8,6 +8,7 @@ import { routing } from '@/i18n/routing';
 import { getLocaleConfig } from '@/i18n/locales';
 import { plexMono, plexSans } from '../fonts';
 import { THEME_SCRIPT } from '@/lib/theme-script';
+import { clarityScript } from '@/lib/clarity';
 import { SITE } from '@/lib/site';
 import { SiteHeader } from '@/components/layout/SiteHeader';
 import { SiteFooter } from '@/components/layout/SiteFooter';
@@ -63,6 +64,9 @@ export default async function LocaleLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        {process.env.NODE_ENV === 'production' && (
+          <script dangerouslySetInnerHTML={{ __html: clarityScript(SITE.clarityId) }} />
+        )}
       </head>
       <body className="flex min-h-dvh flex-col">
         <SiteHeader locale={locale} />

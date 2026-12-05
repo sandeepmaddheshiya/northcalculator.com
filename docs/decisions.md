@@ -76,7 +76,7 @@ Short ADRs. Status: Proposed → Accepted (after owner approval) → Superseded.
 
 ## ADR-013: No analytics at launch
 
-- **Status:** Accepted 2026-11-23 (owner: "leave it")
+- **Status:** Superseded by ADR-032 on 2026-12-05 (owner: "leave it" on 2026-11-23)
 - **Decision:** Ship without analytics or cookies, so no consent banner is needed. Optional later: Cloudflare Web Analytics, which is cookieless.
 
 ## ADR-014: Typography = IBM Plex Sans + IBM Plex Mono
@@ -191,3 +191,10 @@ Short ADRs. Status: Proposed → Accepted (after owner approval) → Superseded.
 - **Context:** Every calculator was reachable from the home page and its category page, but 51 of 174 had no link from another calculator, 28 had one, and no page linked to another inside its text. New calculators linked to older ones and were rarely linked back.
 - **Decision:** Each calculator lists 5 or 6 related calculators, and at least three other calculators must link to it. A page may add `seeAlso` sentences with one `{link}` each, shown after the guidance, when another calculator fits better. Category pages have a short “Which one do you need?” guide (`src/content/linking.ts`). The home page features ten calculators under “Good places to start”, not “popular”, because that would be a claim about traffic. `src/calculators/linking.test.ts` enforces the rules.
 - **Consequences:** Adding a calculator means adding it to the related lists of at least three others. Link sentences describe only what the target does. Navigation links do not change a calculator's version or content date.
+
+## ADR-032: Microsoft Clarity usage analytics
+
+- **Status:** Accepted 2026-12-05 (owner asked to add the Clarity tag, project `zo31z3dbhh`)
+- **Decision:** Load Microsoft's standard Clarity tag inline in the locale layout (`src/lib/clarity.ts`, production builds only), so postbuild hashes it into the per-page CSP. CSP allows `https://www.clarity.ms` and `https://*.clarity.ms` in `script-src`, and `https://*.clarity.ms` and `https://c.bing.com` in `connect-src` and `img-src` (Microsoft's Clarity CSP page). Embeds never load it: they run on other people's sites.
+- **Privacy:** the calculator island and the search dialog carry `data-clarity-mask="True"`, so inputs and results are not recorded. The privacy policy and About page say Clarity is used and which cookies it may set.
+- **Consent:** there is no consent banner. Microsoft enforces Consent Mode for EEA, UK and Swiss visitors (no cookies without a consent signal). The owner should turn cookies off in Clarity under Settings → Setup so no visitor gets Clarity cookies; if a banner is added later, send consent through the Clarity Consent API.

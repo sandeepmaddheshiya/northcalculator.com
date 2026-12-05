@@ -34,7 +34,7 @@ export default function About() {
       <h2>What we promise</h2>
       <ul>
         <li>Calculations run in your browser. Your inputs are never sent to us.</li>
-        <li>No account, no pop-ups and no tracking cookies.</li>
+        <li>No account and no pop-ups. What you enter is hidden from our usage analytics.</li>
         <li>
           Every calculator lists the sources for its formulas, with the date each was accessed.
         </li>

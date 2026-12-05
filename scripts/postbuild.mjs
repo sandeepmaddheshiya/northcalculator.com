@@ -16,7 +16,9 @@ import path from 'node:path';
 
 const OUT = 'out';
 // Third-party origins the client may contact (ADR-007 exchange rates).
-const CONNECT = ["'self'", 'https://open.er-api.com', 'https://cdn.jsdelivr.net'];
+// Microsoft Clarity (ADR-032) also loads its script and sends beacons/images to these origins.
+const CLARITY = ['https://*.clarity.ms', 'https://c.bing.com'];
+const CONNECT = ["'self'", 'https://open.er-api.com', 'https://cdn.jsdelivr.net', ...CLARITY];
 
 function htmlFiles(dir) {
   return readdirSync(dir).flatMap((f) => {
@@ -92,10 +94,10 @@ for (const file of htmlFiles(OUT)) {
   }
   const csp = [
     "default-src 'self'",
-    `script-src 'self' ${[...hashes].join(' ')}`.trim(),
+    `script-src 'self' https://www.clarity.ms https://*.clarity.ms ${[...hashes].join(' ')}`.trim(),
     // React style attributes (e.g. count-up widths) need inline styles; styles cannot execute code.
     "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data:",
+    `img-src 'self' data: ${CLARITY.join(' ')}`,
     "font-src 'self'",
     `connect-src ${CONNECT.join(' ')}`,
     "manifest-src 'self'",

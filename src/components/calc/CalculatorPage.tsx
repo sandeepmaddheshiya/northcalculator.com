@@ -122,16 +122,19 @@ export async function CalculatorPage({ mod, locale }: { mod: CalculatorModule; l
           </h1>
           <p className="mt-2 text-lg text-muted">{content.promise}</p>
         </header>
-        <CalculatorIslandFor
-          category={def.category}
-          id={def.id}
-          locale={locale}
-          today={today}
-          ui={content.ui}
-          chrome={chrome}
-          validation={validation}
-          data={data}
-        />
+        {/* Session recordings (ADR-032) never show what people enter or get back. */}
+        <div data-clarity-mask="True">
+          <CalculatorIslandFor
+            category={def.category}
+            id={def.id}
+            locale={locale}
+            today={today}
+            ui={content.ui}
+            chrome={chrome}
+            validation={validation}
+            data={data}
+          />
+        </div>
       </Container>
 
       <Container className="cv-auto grid grid-cols-[minmax(0,1fr)] gap-12 border-t border-line pt-12 lg:grid-cols-[minmax(0,1fr)_17rem]">
