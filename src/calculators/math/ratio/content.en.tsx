@@ -1,5 +1,18 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
+import { simplify } from './compute';
+
+const SCREENS: readonly [number, number][] = [
+  [1280, 720],
+  [1920, 1080],
+  [2560, 1440],
+  [3840, 2160],
+  [1024, 768],
+  [1920, 1200],
+  [2560, 1080],
+  [3440, 1440],
+];
 
 const out = (r: { outputs: Record<string, unknown> }) => String(r.outputs.result);
 
@@ -103,6 +116,54 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'screen',
+      title: 'The aspect ratio of a 1920 × 1080 screen',
+      body: (r) => (
+        <p>
+          The greatest common factor of 1920 and 1080 is 120, and 1920 ÷ 120 = 16, 1080 ÷ 120 = 9,
+          so the screen is <strong>{out(r)}</strong>. A 1280 × 720 or 3840 × 2160 screen has the
+          same shape, just fewer or more pixels.
+        </p>
+      ),
+    },
+    {
+      id: 'recipe',
+      title: 'Scaling a recipe: 3 cups of flour make 24 cookies',
+      body: (r) => (
+        <p>
+          For 40 cookies, set 24 : 3 = 40 : D. Then 24 × D = 3 × 40 = 120, so D ={' '}
+          <strong>{out(r)}</strong> cups of flour. Scale every ingredient by the same factor, 40/24
+          = 5/3, but check baking times and pan sizes yourself: they do not scale in proportion.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'Common screen resolutions as ratios',
+    Body: () => (
+      <>
+        <p>
+          Each resolution below is simplified by its greatest common factor, the same way the
+          calculator does it. Resolutions with the same simplified ratio have the same shape.
+        </p>
+        <RefTable
+          caption="Screen resolutions in pixels and their simplified ratio"
+          head={['Resolution', 'Simplified ratio']}
+          numeric={[1]}
+          rows={SCREENS.map(([w, h]) => {
+            const s = simplify(w, h);
+            return [`${w} × ${h}`, s ? `${s[0]} : ${s[1]}` : ''];
+          })}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'Worked examples from OpenStax Prealgebra 2e (sections 5.6 and 6.5) give the book’s answers, including ratios of decimals (4.8 to 11.2 is 3 : 7), mixed numbers (1 1/4 to 2 3/8 is 10 : 19) and proportions such as a dose by body weight and a currency conversion.',
+    'Property tests on random whole numbers up to a million confirm that a simplified ratio always keeps the same proportion, and that every solved proportion satisfies A × D = B × C.',
+    'Large whole numbers stay exact, and impossible inputs such as 0 : 0 are refused.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

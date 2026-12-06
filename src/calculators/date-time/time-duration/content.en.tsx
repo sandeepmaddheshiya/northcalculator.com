@@ -1,5 +1,9 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
+import { decimalExpansion } from '@/engine/expansion';
+
+const MINUTES = [1, 5, 6, 10, 12, 15, 20, 25, 30, 35, 40, 45, 50, 55] as const;
 
 const o = (r: { outputs: Record<string, unknown> }, k = 'hm') => r.outputs[k];
 
@@ -88,6 +92,54 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'flight',
+      title: 'An overnight flight: departs 22:40, lands 06:15',
+      body: (r) => (
+        <p>
+          It is 1 hour 20 minutes to midnight and 6 hours 15 minutes after it, so the flight takes{' '}
+          <strong>{String(o(r))}</strong>, {String(o(r, 'minutes'))} minutes. If the two airports
+          are in different time zones, convert both times to one zone first: the times printed on a
+          ticket are local.
+        </p>
+      ),
+    },
+    {
+      id: 'parking',
+      title: 'Parking from 8:05 to 11:50',
+      body: (r) => (
+        <p>
+          From 8:05 to 11:05 is 3 hours and 45 more minutes reach 11:50:{' '}
+          <strong>{String(o(r))}</strong>, or {String(o(r, 'hours'))} hours. A car park that charges
+          per started hour would bill 4 hours.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'Minutes as decimal hours',
+    Body: () => (
+      <>
+        <p>
+          Timesheets and payroll need hours as a decimal: divide the minutes by 60. Values that
+          repeat forever are cut after four decimal places and end in “…”, without rounding. A
+          common mistake is writing 7 hours 30 minutes as 7.3: it is 7.5.
+        </p>
+        <RefTable
+          caption="Minutes and their value in decimal hours"
+          head={['Minutes', 'Decimal hours']}
+          numeric={[1]}
+          rows={MINUTES.map((m) => [`${m} min`, decimalExpansion(m, 60)])}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'The unit relationships come from two independent references, OpenStax Prealgebra 2e (Table 7.2) and the SI Brochure from the International Bureau of Weights and Measures (Table 8): 1 hour is 60 minutes and 1 day is 24 hours, so a full day comes out as 1,440 minutes.',
+    'The examples in the questions below (10:45 to 15:20, 21:30 to 05:15 and 08:20 to 11:05) are recalculated by the tests.',
+    'A property test picks 100 random pairs of times on every run and confirms that going from A to B and then from B back to A always adds up to exactly 24 hours, or to zero when the two times are the same.',
+    'Impossible times such as 25:00 give no result instead of a wrong one.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

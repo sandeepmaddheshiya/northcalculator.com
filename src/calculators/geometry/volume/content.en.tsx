@@ -1,5 +1,6 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
 
 const o = (r: { outputs: Record<string, unknown> }, k = 'volume') => r.outputs[k] as number;
 
@@ -104,6 +105,61 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'aquarium',
+      title: 'How many litres does a 60 × 30 × 40 cm aquarium hold?',
+      body: (r, fmt) => (
+        <p>
+          60 × 30 × 40 = <strong>{fmt.sig(o(r))} cm³</strong>. A litre is 1,000 cm³, so the tank
+          holds 72 litres when full to the brim. Gravel, decorations and the gap left at the top
+          reduce the water it actually takes. The glass, not counting a lid, is the surface area
+          minus the top: {fmt.sig(o(r, 'surface'))} − 60 × 30 = 9,000 cm².
+        </p>
+      ),
+    },
+    {
+      id: 'mulch',
+      title: 'Mulch for a 3 m × 1.2 m bed, 7.5 cm deep',
+      body: (r, fmt) => (
+        <p>
+          Put every length in the same unit first: 7.5 cm is 0.075 m. Then 3 × 1.2 × 0.075 ={' '}
+          <strong>{fmt.sig(o(r))} m³</strong>, which is 270 litres. Mixing metres and centimetres in
+          one calculation is the most common mistake: 3 × 1.2 × 7.5 would suggest 27 m³, a hundred
+          times too much.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'From cubic units to litres and gallons',
+    Body: () => (
+      <>
+        <p>
+          The calculator gives volume in cubic units of whatever length you enter. These exact
+          relationships turn that into capacity. They follow from the litre being one cubic
+          decimetre, the inch being exactly 2.54 cm and the US gallon being exactly 231 cubic
+          inches.
+        </p>
+        <RefTable
+          caption="Cubic units and their capacity (all values exact)"
+          head={['Volume', 'Equals']}
+          rows={[
+            ['1 cm³', '1 millilitre'],
+            ['1,000 cm³', '1 litre'],
+            ['1 m³', '1,000 litres'],
+            ['1 in³', '16.387064 cm³'],
+            ['1 ft³', '1,728 in³ = 28.316846592 litres'],
+            ['1 US gallon', '231 in³ = 3.785411784 litres'],
+          ]}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'Seven worked examples from OpenStax Prealgebra 2e (section 9.6) are recalculated: boxes, a cube, a sphere, two cylinders and a cone. The book rounds π to 3.14, so the tests rescale the calculator’s answers to 3.14 and match the printed values exactly; on this page the full value of π is used.',
+    'A property test on random sizes confirms that a cone always holds one third of the cylinder with the same radius and height.',
+    'The cone’s surface area, which needs the slant height, is checked separately.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

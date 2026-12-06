@@ -35,6 +35,13 @@ export interface CalculatorContent {
    * replaced by a link whose text is the target calculator's name.
    */
   seeAlso?: readonly { id: string; text: string }[];
+  /** Optional quick-reference table people come back to (e.g. fractions as decimals). */
+  reference?: { title: string; Body: ComponentType };
+  /**
+   * Optional: how this calculator was checked, one plain sentence each. Every sentence must
+   * describe a test that exists in compute.test.ts.
+   */
+  checks?: readonly string[];
   /** 4–8 specific questions; answers are plain text (also used for FAQPage JSON-LD). */
   faqs: readonly { q: string; a: string }[];
   /** Short sample result for the OG image, from the default inputs. */

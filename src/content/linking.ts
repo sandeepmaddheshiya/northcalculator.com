@@ -92,13 +92,15 @@ export const HUB_GUIDES: Record<string, Partial<Record<CategoryKey, Guide>>> = {
  */
 export const START_HERE = [
   'fraction',
-  'percentage',
-  'time',
   'time-duration',
+  'time',
   'date-add',
-  'age',
   'volume',
   'slope',
+  'ratio',
   'discount',
+  'percentage-change',
+  'percentage',
+  'age',
   'mortgage',
 ] as const;

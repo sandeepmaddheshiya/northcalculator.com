@@ -137,6 +137,8 @@
     "rounding": "Rounding",
     "sources": "Sources",
     "accessed": "accessed {date}",
+    "sectionChecks": "How we checked this calculator",
+    "draftedAi": "How this page was made: drafted with the help of AI tools, then checked with automated tests against the sources above.",
     "reviewPending": "Review status: results tested automatically, not yet reviewed by a person (review pending).",
     "reviewed": "Reviewed by {name} on {date}.",
     "version": "Version {version}, content updated {date}.",

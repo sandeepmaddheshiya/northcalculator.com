@@ -1,6 +1,19 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { currencyUi } from '@/calculators/currencies';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
+
+const OFF = [10, 15, 20, 25, 30, 40, 50, 70] as const;
+/** Stacked pairs: the second discount applies to the already reduced price. */
+const STACKS: readonly [number, number][] = [
+  [20, 10],
+  [25, 20],
+  [30, 20],
+  [40, 10],
+  [50, 20],
+  [50, 50],
+];
+const combined = (a: number, b: number) => 100 - ((100 - a) * (100 - b)) / 100;
 
 const o = (r: { outputs: Record<string, unknown> }, k: string) => r.outputs[k] as number;
 
@@ -117,6 +130,63 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'wasNow',
+      title: 'A tag that says “Was $250, now $185”',
+      body: (r, fmt) => (
+        <p>
+          Choose the percentage mode. You save {fmt.money(o(r, 'saved'))}, and 65 ÷ 250 = 0.26, so
+          the real discount is <strong>{fmt.pct(o(r, 'result'), 0)}</strong>. Working this out is a
+          quick way to check whether an “up to 30% off” banner applies to the item in your hand.
+        </p>
+      ),
+    },
+    {
+      id: 'halfPrice',
+      title: 'Buy one, get the second half price',
+      body: (r, fmt) => (
+        <p>
+          Two $40 items would cost $80; with the second at half price you pay $60. Enter 80 as the
+          original and 60 as the sale price: the deal is{' '}
+          <strong>{fmt.pct(o(r, 'result'), 0)}</strong> off the pair, not 50%. It is only a saving
+          if you wanted two.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'Discounts at a glance',
+    Body: () => (
+      <>
+        <p>
+          To find a sale price in one step, multiply by what you still pay: 30% off means paying
+          70%, so multiply by 0.70.
+        </p>
+        <RefTable
+          caption="Percentage off and the multiplier for the sale price"
+          head={['Discount', 'You pay', 'Multiply by']}
+          numeric={[1, 2]}
+          rows={OFF.map((p) => [`${p}% off`, `${100 - p}%`, ((100 - p) / 100).toFixed(2)])}
+        />
+        <p>
+          Stacked discounts multiply rather than add, because the second one comes off the reduced
+          price.
+        </p>
+        <RefTable
+          caption="Two discounts applied one after the other, and what they add up to"
+          head={['Discounts', 'Combined', 'Not']}
+          numeric={[1, 2]}
+          rows={STACKS.map(([a, b]) => [`${a}% then ${b}%`, `${combined(a, b)}%`, `${a + b}%`])}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'Nine worked problems from OpenStax Contemporary Mathematics (section 6.2, Examples 6.10 to 6.15) give the book’s answers for sale prices, percentages off and original prices.',
+    'One of the book’s examples (6.11b) contains an arithmetic error; the test uses the correct answer, 19.56% off, and the error is noted in the test file.',
+    'Stacked discounts are tested to multiply (25% then 20% is 40% in total), a 100% discount gives a price of zero, and a “sale” price above the original is reported as a markup.',
+    'A zero original price is refused instead of giving a meaningless percentage.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

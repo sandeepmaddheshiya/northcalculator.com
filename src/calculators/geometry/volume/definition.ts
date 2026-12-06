@@ -63,11 +63,34 @@ export const definition: CalculatorDefinition = {
       locator:
         'volume and surface area formulas for rectangular solids, cubes, spheres, cylinders and cones',
     },
+    {
+      title:
+        'Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices (Handbook 44), Appendix C',
+      publisher: 'National Institute of Standards and Technology',
+      url: 'https://www.nist.gov/pml/owm/nist-handbook-44-current-edition',
+      accessed: '2026-11-24',
+      locator:
+        '1 yd = 0.9144 m (so 1 in = 2.54 cm) and 1 US gallon = 231 in³, for the capacity table',
+    },
+    {
+      title: 'The International System of Units (SI Brochure), 9th edition',
+      publisher: 'Bureau International des Poids et Mesures (BIPM)',
+      url: 'https://www.bipm.org/en/publications/si-brochure',
+      accessed: '2026-11-24',
+      locator: 'Table 8: the litre, 1 L = 1 dm³ = 1,000 cm³',
+    },
   ],
-  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-06' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
+  version: '1.1.0',
+  changelog: [
+    {
+      version: '1.1.0',
+      date: '2026-12-06',
+      note: 'Added everyday examples, a formula table and how the calculator is checked.',
+    },
+    { version: '1.0.0', date: '2026-11-24', note: 'First published.' },
+  ],
   related: ['surface-area', 'area', 'volume-converter', 'density', 'concrete', 'board-feet'],
   examples: [
     {
@@ -81,7 +104,13 @@ export const definition: CalculatorDefinition = {
       expect: { volume: 653.451271947 },
     },
     { id: 'sphere', inputs: { shape: 'sphere', a: 6 }, expect: { volume: 904.778684234 } },
+    {
+      id: 'aquarium',
+      inputs: { shape: 'box', a: 60, b: 30, c: 40 },
+      expect: { volume: 72000, surface: 10800 },
+    },
+    { id: 'mulch', inputs: { shape: 'box', a: 3, b: 1.2, c: 0.075 }, expect: { volume: 0.27 } },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-24',
+  contentUpdated: '2026-12-06',
 };

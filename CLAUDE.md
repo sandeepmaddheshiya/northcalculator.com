@@ -9,7 +9,7 @@ Read `BRIEF.md` (the owner's brief, condensed) and `docs/decisions.md` (ADRs) be
 - Phase 5: embeds ✅ (`/embed/{locale}/{id}`, ADR-024); workers deferred (ADR-025); Wave 2 calculators not started.
 - Phase 6: launch docs ✅ (docs/seo-launch-checklist.md, docs/growth.md); deploy, DNS and Search Console need the owner.
 - Phase 7: `pnpm check:stale` flags overdue reviews. The owner reviewed the first 174 calculators (2026-12-01, ADR-030); new ones start `review: pending` (ADR-011).
-- Next: more Wave 1 calculators via `pnpm new:calculator`, highest demand first.
+- Indexing recovery (ADR-033): no new calculators; deepen the pages with search demand first (9 done at v1.1.0, 2026-12-06). Clarity analytics live (ADR-032).
 
 ## Commands
 

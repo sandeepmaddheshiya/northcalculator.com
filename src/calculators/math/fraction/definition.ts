@@ -82,10 +82,17 @@ export const definition: CalculatorDefinition = {
       locator: 'least common denominator; Examples 4.67–4.71, 4.73',
     },
   ],
-  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-06' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
+  version: '1.1.0',
+  changelog: [
+    {
+      version: '1.1.0',
+      date: '2026-12-06',
+      note: 'Added everyday examples, a fraction-to-decimal table and how the calculator is checked.',
+    },
+    { version: '1.0.0', date: '2026-11-24', note: 'First published.' },
+  ],
   related: ['lcm-gcf', 'ratio', 'percentage', 'rounding', 'prime-factorization'],
   examples: [
     { id: 'lcd', inputs: { an: 7, ad: 12, op: 'add', bn: 5, bd: 18 }, expect: { result: '31/36' } },
@@ -99,7 +106,22 @@ export const definition: CalculatorDefinition = {
       inputs: { aw: 2, an: 1, ad: 4, op: 'mul', bw: 1, bn: 1, bd: 3 },
       expect: { result: '3', mixed: '3' },
     },
+    {
+      id: 'recipe',
+      inputs: { an: 3, ad: 4, op: 'add', bn: 2, bd: 3 },
+      expect: { result: '17/12', mixed: '1 5/12' },
+    },
+    {
+      id: 'board',
+      inputs: { aw: 2, an: 3, ad: 16, op: 'sub', bn: 5, bd: 8 },
+      expect: { result: '25/16', mixed: '1 9/16' },
+    },
+    {
+      id: 'servings',
+      inputs: { an: 6, ad: 1, op: 'div', bn: 3, bd: 4 },
+      expect: { result: '8' },
+    },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-24',
+  contentUpdated: '2026-12-06',
 };

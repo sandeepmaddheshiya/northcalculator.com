@@ -117,3 +117,5 @@ export const compute: ComputeFn = (inputs, { fmt }) => {
     warnings: [],
   };
 };
+
+export { decimalExpansion } from '@/engine/expansion';

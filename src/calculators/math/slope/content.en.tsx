@@ -1,5 +1,19 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
+import { decimalExpansion } from '@/engine/expansion';
+
+/** Rise : run pairs for the grade table; angle = arctan(rise/run). */
+const GRADES: readonly [number, number][] = [
+  [1, 20],
+  [1, 12],
+  [1, 8],
+  [1, 4],
+  [1, 2],
+  [1, 1],
+  [2, 1],
+];
+const deg = (rise: number, run: number) => ((Math.atan(rise / run) * 180) / Math.PI).toFixed(1);
 
 const o = (r: { outputs: Record<string, unknown> }, k = 'slope') => String(r.outputs[k]);
 
@@ -86,6 +100,60 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'road',
+      title: 'A road that climbs 60 m over 1 km',
+      body: (r) => (
+        <p>
+          Put the start at (0, 0) and the end at (1000, 60), both in metres. The slope is{' '}
+          <strong>{o(r)}</strong>, which a road sign shows as a 6% grade: the percentage is the
+          slope times 100. The angle is only about {Number(o(r, 'angle')).toFixed(1)}°, which is why
+          a 6% hill feels steeper than its angle sounds.
+        </p>
+      ),
+    },
+    {
+      id: 'ramp',
+      title: 'A ramp rising 50 cm over 6 m',
+      body: (r) => (
+        <p>
+          Use one unit for both: 6 m is 600 cm, so the points are (0, 0) and (600, 50). The slope is{' '}
+          <strong>{o(r)}</strong>, a rise of 1 for every 12 along, at an angle of about{' '}
+          {Number(o(r, 'angle')).toFixed(2)}°. Building codes set maximum ramp slopes, so check the
+          rules that apply where you are.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'Slope, grade and angle',
+    Body: () => (
+      <>
+        <p>
+          The same steepness can be written as a ratio (rise : run), a slope, a percentage grade or
+          an angle. Grade is the slope times 100; the angle is the arctangent of the slope. A 100%
+          grade is 45°, not vertical. Slopes and grades that repeat forever are cut and end in “…”.
+        </p>
+        <RefTable
+          caption="Equivalent ways to state a slope (angles rounded to 0.1°)"
+          head={['Rise : run', 'Slope', 'Grade', 'Angle']}
+          numeric={[1, 2, 3]}
+          rows={GRADES.map(([rise, run]) => [
+            `${rise} : ${run}`,
+            decimalExpansion(rise, run),
+            `${decimalExpansion(100 * rise, run, 2)}%`,
+            `${deg(rise, run)}°`,
+          ])}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'Worked examples from two separate OpenStax textbooks, Intermediate Algebra 2e and College Algebra 2e, give the books’ answers for slope, distance and midpoint, including vertical lines (undefined slope) and horizontal lines (slope 0).',
+    'The line equation, exact square-root distances such as 6√2, and the angle of inclination (slope 1 is 45°, a vertical line is 90°) are tested.',
+    'A property test on random pairs of points confirms that swapping the two points changes nothing and that the midpoint is the same distance from both.',
+    'Two identical points are refused, since they do not define a line.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

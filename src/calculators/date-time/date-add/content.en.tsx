@@ -1,5 +1,6 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
 
 const o = (r: { outputs: Record<string, unknown> }, k: string) => r.outputs[k];
 
@@ -103,6 +104,77 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'notice',
+      title: '30 days’ notice given on 7 December 2026',
+      body: (r, fmt) => (
+        <p>
+          24 days take you to 31 December and 6 more into January, so the notice period ends on{' '}
+          <strong>{fmt.date(String(o(r, 'result')))}</strong>, a {String(o(r, 'weekday'))}. Check
+          how your contract counts: “30 days” and “one month” are not the same length.
+        </p>
+      ),
+    },
+    {
+      id: 'warranty',
+      title: 'A 2-year warranty bought on 29 February 2024',
+      body: (r, fmt) => (
+        <p>
+          2026 is not a leap year, so it has no 29 February. The calculator moves the date to the
+          last day of that month: <strong>{fmt.date(String(o(r, 'result')))}</strong>. If the
+          warranty terms define the end date differently, the terms decide.
+        </p>
+      ),
+    },
+    {
+      id: 'deadline',
+      title: 'Booking deadline 6 weeks before 15 March 2027',
+      body: (r, fmt) => (
+        <p>
+          Choose Subtract and enter 6 weeks. Six weeks is 42 days, and February 2027 has 28, so the
+          deadline is <strong>{fmt.date(String(o(r, 'result')))}</strong>, the same weekday as the
+          event.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'Days in each month',
+    Body: () => (
+      <>
+        <p>
+          Adding months keeps the day of the month, so month lengths matter. A year is a leap year
+          when it divides by 4, except century years, which must divide by 400: 2028 is a leap year,
+          2100 is not, 2000 was.
+        </p>
+        <RefTable
+          caption="Month lengths in the Gregorian calendar"
+          head={['Month', 'Days']}
+          numeric={[1]}
+          rows={[
+            ['January', '31'],
+            ['February', '28, or 29 in a leap year'],
+            ['March', '31'],
+            ['April', '30'],
+            ['May', '31'],
+            ['June', '30'],
+            ['July', '31'],
+            ['August', '31'],
+            ['September', '30'],
+            ['October', '31'],
+            ['November', '30'],
+            ['December', '31'],
+          ]}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'Thirty random date calculations, covering years, months, weeks and days in both directions, give the same dates as Python’s dateutil library, an independent and widely used implementation.',
+    'Month ends are tested: 31 January plus one month is 28 February, or 29 February in a leap year such as 2028, and the calculator says when it has moved a date.',
+    'Business-day counts match a separate Python count, including Friday plus one business day landing on Monday.',
+    'Subtraction across a year boundary and invalid start dates are tested.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

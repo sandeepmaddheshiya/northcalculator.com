@@ -76,14 +76,16 @@ export async function CalculatorPage({ mod, locale }: { mod: CalculatorModule; l
 
   const dateStr = (iso: string) =>
     format.dateTime(new Date(`${iso}T12:00:00Z`), { dateStyle: 'long', timeZone: 'UTC' });
-  const toc = [
+  const toc: [string, string][] = [
     ['summary', t('sectionSummary')],
     ['how', t('sectionHow')],
     ['examples', t('sectionExamples')],
+    ...(content.reference ? [['reference', content.reference.title] as [string, string]] : []),
     ['guidance', t('sectionGuidance')],
     ['faq', t('sectionFaq')],
     ['sources', t('sectionSources')],
-  ] as const;
+  ];
+  const Reference = content.reference?.Body;
   const HowItWorks = content.HowItWorks;
   const Guidance = content.Guidance;
 
@@ -164,6 +166,13 @@ export async function CalculatorPage({ mod, locale }: { mod: CalculatorModule; l
               </section>
             ))}
 
+            {content.reference && Reference && (
+              <>
+                <h2 id="reference">{content.reference.title}</h2>
+                <Reference />
+              </>
+            )}
+
             <h2 id="guidance">{t('sectionGuidance')}</h2>
             <Guidance />
             {content.seeAlso && content.seeAlso.length > 0 && (
@@ -199,6 +208,17 @@ export async function CalculatorPage({ mod, locale }: { mod: CalculatorModule; l
             <p>
               <strong>{t('rounding')}:</strong> {content.ui[def.roundingKey]}
             </p>
+            {content.checks && content.checks.length > 0 && (
+              <>
+                <h3>{t('sectionChecks')}</h3>
+                <ul>
+                  {content.checks.map((c) => (
+                    <li key={c}>{c}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {def.draftedWith === 'ai-assisted' && <p>{t('draftedAi')}</p>}
             <p>
               {def.review.status === 'reviewed' && def.review.reviewer && def.review.date
                 ? t('reviewed', { name: def.review.reviewer, date: dateStr(def.review.date) })

@@ -96,10 +96,17 @@ export const definition: CalculatorDefinition = {
       locator: 'Examples 6.10–6.15: discount, sale price, percent discount and original price',
     },
   ],
-  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-06' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
+  version: '1.1.0',
+  changelog: [
+    {
+      version: '1.1.0',
+      date: '2026-12-06',
+      note: 'Added everyday examples, a discount and stacked-discount table and how the calculator is checked.',
+    },
+    { version: '1.0.0', date: '2026-11-24', note: 'First published.' },
+  ],
   related: ['percentage-change', 'sales-tax', 'unit-price', 'margin', 'percentage'],
   examples: [
     {
@@ -113,7 +120,17 @@ export const definition: CalculatorDefinition = {
       expect: { result: 72, combined: 40 },
     },
     { id: 'tires', inputs: { mode: 'original', price: 189, off: 10 }, expect: { result: 210 } },
+    {
+      id: 'wasNow',
+      inputs: { mode: 'percent', price: 250, sale: 185 },
+      expect: { result: 26, saved: 65 },
+    },
+    {
+      id: 'halfPrice',
+      inputs: { mode: 'percent', price: 80, sale: 60 },
+      expect: { result: 25, saved: 20 },
+    },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-24',
+  contentUpdated: '2026-12-06',
 };

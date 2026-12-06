@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import fc from 'fast-check';
 import { makeFmt } from '@/calculators/fmt';
-import { compute, gcd } from './compute';
+import { compute, decimalExpansion, gcd } from './compute';
 import { definition } from './definition';
 
 const ctx = { today: '2026-11-24', fmt: makeFmt('en') };
@@ -76,5 +76,19 @@ describe('fractions: worked examples match the published prose', () => {
   it.each(definition.examples.map((e) => [e.id, e] as const))('%s', (_id, e) => {
     const r = compute({ aw: 0, bw: 0, ...e.inputs } as never, ctx);
     for (const [k, v] of Object.entries(e.expect)) expect(r.outputs[k]).toBe(v);
+  });
+});
+
+describe('fractions: reference table expansions (long division)', () => {
+  it('terminating decimals are exact', () => {
+    expect(decimalExpansion(1, 2)).toBe('0.5');
+    expect(decimalExpansion(1, 16)).toBe('0.0625');
+    expect(decimalExpansion(7, 8)).toBe('0.875');
+    expect(decimalExpansion(100, 16, 2)).toBe('6.25');
+  });
+  it('recurring decimals are cut, not rounded', () => {
+    expect(decimalExpansion(2, 3)).toBe('0.6666…');
+    expect(decimalExpansion(1, 6)).toBe('0.1666…');
+    expect(decimalExpansion(500, 6, 2)).toBe('83.33…');
   });
 });

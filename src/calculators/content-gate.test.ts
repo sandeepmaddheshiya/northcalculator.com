@@ -162,6 +162,8 @@ describe('content gate: page content (content-guidelines §2)', () => {
         content.summary,
         ...Object.values(content.ui),
         ...content.faqs.flatMap((f) => [f.q, f.a]),
+        ...(content.checks ?? []),
+        content.reference?.title ?? '',
       ].join('\n');
       for (const re of BANNED) expect(text, `banned phrase ${re}`).not.toMatch(re);
       // A letter followed by "!" is punctuation; digits followed by "!" are factorials (170!).

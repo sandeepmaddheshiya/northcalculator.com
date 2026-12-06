@@ -50,10 +50,17 @@ export const definition: CalculatorDefinition = {
       locator: 'Table 8: minute, hour and day accepted for use with the SI (1 d = 86 400 s)',
     },
   ],
-  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-06' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
+  version: '1.1.0',
+  changelog: [
+    {
+      version: '1.1.0',
+      date: '2026-12-06',
+      note: 'Added everyday examples, a minutes-to-decimal-hours table and how the calculator is checked.',
+    },
+    { version: '1.0.0', date: '2026-11-24', note: 'First published.' },
+  ],
   related: ['time', 'hours-worked', 'date-difference', 'time-zone', 'time-converter'],
   examples: [
     {
@@ -67,7 +74,17 @@ export const definition: CalculatorDefinition = {
       inputs: { start: '13:50', end: '14:35' },
       expect: { hm: '45 min', hours: 0.75 },
     },
+    {
+      id: 'flight',
+      inputs: { start: '22:40', end: '06:15' },
+      expect: { hm: '7 h 35 min', minutes: 455 },
+    },
+    {
+      id: 'parking',
+      inputs: { start: '08:05', end: '11:50' },
+      expect: { hm: '3 h 45 min', hours: 3.75 },
+    },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-24',
+  contentUpdated: '2026-12-06',
 };

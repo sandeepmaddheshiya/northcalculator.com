@@ -1,5 +1,9 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
+import { decimalExpansion } from '@/engine/expansion';
+
+const FALLS = [10, 20, 25, 30, 40, 50, 75, 90] as const;
 
 const o = (r: { outputs: Record<string, unknown> }, k = 'change') => r.outputs[k] as number;
 
@@ -100,6 +104,53 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'raise',
+      title: 'A pay rise from $52,000 to $54,600',
+      body: (r, fmt) => (
+        <p>
+          The increase is ${fmt.int(o(r, 'difference'))}, and 2,600 ÷ 52,000 = 0.05, a rise of{' '}
+          <strong>{fmt.pct(o(r), 2)}</strong>. To judge whether it beats rising prices, compare it
+          with the inflation rate over the same year.
+        </p>
+      ),
+    },
+    {
+      id: 'subscription',
+      title: 'A subscription going from $9.99 to $12.99 a month',
+      body: (r, fmt) => (
+        <p>
+          A $3 rise sounds small, but 3 ÷ 9.99 is a <strong>{fmt.pct(o(r), 2)}</strong> increase.
+          Percentages make price changes on different products comparable: a $3 rise on a $100 item
+          would be 3%.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'How much a fall needs to recover',
+    Body: () => (
+      <>
+        <p>
+          After a fall of d%, getting back to the start takes a rise of d ÷ (100 − d) × 100%. The
+          deeper the fall, the faster that grows. Values that repeat forever are cut after two
+          decimal places and end in “…”.
+        </p>
+        <RefTable
+          caption="A percentage fall and the rise needed to get back to the starting value"
+          head={['Fall', 'Rise needed to recover']}
+          numeric={[0, 1]}
+          rows={FALLS.map((d) => [`−${d}%`, `+${decimalExpansion(100 * d, 100 - d, 2)}%`])}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'Two worked examples from OpenStax Prealgebra 2e (section 6.2), a fee rise and a fuel price fall, give the book’s rounded answers, and the exact values behind them are asserted too.',
+    'Turning points are tested: 80 to 100 is +25% while 100 to 80 is −20%, a fall to zero is −100%, a zero starting value has no percentage change, and negative starting values are handled by their size.',
+    'A property test on random values confirms that applying a change and then its reverse always returns the starting value.',
+    'Differences are free of floating-point noise, so 0.3 − 0.1 shows as 0.2.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

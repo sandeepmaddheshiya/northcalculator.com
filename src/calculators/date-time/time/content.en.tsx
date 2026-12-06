@@ -1,5 +1,6 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
 
 const o = (r: { outputs: Record<string, unknown> }, k = 'result') => r.outputs[k];
 
@@ -104,6 +105,49 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'videos',
+      title: 'Two videos of 47:35 and 52:40',
+      body: (r) => (
+        <p>
+          Seconds: 35 + 40 = 75, which is 1 minute 15 seconds. Minutes: 47 + 52 + 1 = 100, which is
+          1 hour 40 minutes. Watching both takes <strong>{String(o(r))}</strong>.
+        </p>
+      ),
+    },
+    {
+      id: 'race',
+      title: 'Marathon second half: finished in 3:52:10, halfway at 1:54:45',
+      body: (r) => (
+        <p>
+          Choose Subtract. The second half took <strong>{String(o(r))}</strong>, 2 minutes 40
+          seconds slower than the first. Runners call this a positive split.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'Time units at a glance',
+    Body: () => (
+      <RefTable
+        caption="How the time units relate (a day is taken as exactly 24 hours)"
+        head={['Unit', 'Hours', 'Minutes', 'Seconds']}
+        numeric={[1, 2, 3]}
+        rows={[
+          ['1 minute', '1/60', '1', '60'],
+          ['1 hour', '1', '60', '3,600'],
+          ['1 day', '24', '1,440', '86,400'],
+          ['1 week', '168', '10,080', '604,800'],
+        ]}
+      />
+    ),
+  },
+  checks: [
+    'Two independent references fix the units: the SI Brochure (Table 8) gives 1 day = 86,400 seconds and 1 hour = 3,600 seconds, and OpenStax Prealgebra 2e Example 7.46 gives 9 weeks = 90,720 minutes, which the calculator reproduces.',
+    'Borrowing and carrying are tested: 8 h minus 3 h 25 min 40 s gives 4 h 34 min 20 s, and totals carry into days.',
+    'Oversized entries are tidied (90 minutes becomes 1 h 30 min), decimal entries such as 1.5 hours work, and fractional seconds stay exact to the millisecond.',
+    'Property tests on random times confirm that adding and then subtracting a time returns the original, and that the order of two added times does not matter.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>

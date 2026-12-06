@@ -1,5 +1,28 @@
 import type { CalculatorContent } from '@/calculators/content-types';
 import { Formula } from '@/components/calc/Formula';
+import { RefTable } from '@/components/content/RefTable';
+import { decimalExpansion } from './compute';
+
+const COMMON: readonly [number, number][] = [
+  [1, 2],
+  [1, 3],
+  [2, 3],
+  [1, 4],
+  [3, 4],
+  [1, 5],
+  [2, 5],
+  [3, 5],
+  [4, 5],
+  [1, 6],
+  [5, 6],
+  [1, 8],
+  [3, 8],
+  [5, 8],
+  [7, 8],
+  [1, 10],
+  [1, 12],
+  [1, 16],
+];
 
 const o = (r: { outputs: Record<string, unknown> }, k: string) => r.outputs[k];
 
@@ -105,6 +128,68 @@ export const content: CalculatorContent = {
         </p>
       ),
     },
+    {
+      id: 'recipe',
+      title: 'In the kitchen: 3/4 cup of milk plus 2/3 cup of cream',
+      body: (r) => (
+        <p>
+          The common denominator of 4 and 3 is 12, so 3/4 = 9/12 and 2/3 = 8/12. Together that is{' '}
+          <strong>{String(o(r, 'result'))}</strong> cups, or {String(o(r, 'mixed'))} cups: a little
+          more than 1 1/3 cups, since 1 1/3 is 1 4/12.
+        </p>
+      ),
+    },
+    {
+      id: 'board',
+      title: 'In the workshop: cutting 5/8 inch off a 2 3/16 inch board',
+      body: (r) => (
+        <p>
+          Tape measures are marked in sixteenths, so work in sixteenths: 2 3/16 = 35/16 and 5/8 =
+          10/16. What is left is 25/16, which is <strong>{String(o(r, 'mixed'))}</strong> inches,
+          the mark nine sixteenths past 1 inch.
+        </p>
+      ),
+    },
+    {
+      id: 'servings',
+      title: 'Portions: how many 3/4 cup servings are in 6 cups?',
+      body: (r) => (
+        <p>
+          This is a division question, how many 3/4s fit into 6. Enter 6 as 6/1: 6 ÷ 3/4 = 6 × 4/3 =
+          24/3 = <strong>{String(o(r, 'result'))}</strong> servings. The answer is larger than 6
+          because each serving is smaller than a cup.
+        </p>
+      ),
+    },
+  ],
+  reference: {
+    title: 'Common fractions as decimals and percentages',
+    Body: () => (
+      <>
+        <p>
+          Fractions whose denominator has no prime factors other than 2 and 5 end, like 3/8 = 0.375.
+          All others repeat forever: those rows are cut after four decimal places and end in “…”,
+          without rounding.
+        </p>
+        <RefTable
+          caption="Fraction, decimal and percentage equivalents"
+          head={['Fraction', 'Decimal', 'Percentage']}
+          numeric={[1, 2]}
+          rows={COMMON.map(([n, d]) => [
+            `${n}/${d}`,
+            decimalExpansion(n, d),
+            `${decimalExpansion(100 * n, d, 2)}%`,
+          ])}
+        />
+      </>
+    ),
+  },
+  checks: [
+    'Fourteen worked examples from OpenStax Prealgebra 2e (sections 4.2 and 4.5), covering all four operations, negative fractions and simplifying, give the textbook’s answers. Each answer was also checked independently with Python’s exact fractions module.',
+    'A property test adds and then subtracts 100 random fraction pairs on every run and confirms it always gets back the starting fraction exactly.',
+    'Very large fractions, with numerators and denominators around a trillion, still come out exact.',
+    'Zero denominators and division by zero are refused with a message instead of a wrong answer.',
+    'Every worked example on this page is recalculated by the tests, so the text and the calculator cannot disagree.',
   ],
   Guidance: () => (
     <ul>
@@ -145,6 +230,10 @@ export const content: CalculatorContent = {
     {
       q: 'How do I convert an improper fraction to a mixed number?',
       a: 'Divide the numerator by the denominator. The whole-number result is the whole part and the remainder is the new numerator. 9/4 is 2 remainder 1, so it is 2 1/4. The calculator shows the mixed number whenever the result is improper.',
+    },
+    {
+      q: 'How can I tell which of two fractions is bigger?',
+      a: 'Cross-multiply. To compare 5/8 and 3/5, compare 5 × 5 = 25 with 3 × 8 = 24. The larger product belongs to the larger fraction, so 5/8 is bigger. You can also subtract them here: 5/8 − 3/5 = 1/40, and a positive answer means the first fraction is larger.',
     },
   ],
   ogSample: (r) => `1/2 + 1/3 = ${String(r.outputs.result ?? '')}`,

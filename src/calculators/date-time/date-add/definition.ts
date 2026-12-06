@@ -110,10 +110,17 @@ export const definition: CalculatorDefinition = {
       locator: 'Gregorian leap-year rule',
     },
   ],
-  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-06' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
+  version: '1.1.0',
+  changelog: [
+    {
+      version: '1.1.0',
+      date: '2026-12-06',
+      note: 'Added everyday examples, a month-length table and how the calculator is checked.',
+    },
+    { version: '1.0.0', date: '2026-11-24', note: 'First published.' },
+  ],
   related: ['date-difference', 'days-until', 'business-days', 'age', 'week-number'],
   examples: [
     { id: 'ninety', inputs: { start: '2026-11-24', days: 90 }, expect: { result: '2027-02-22' } },
@@ -127,7 +134,18 @@ export const definition: CalculatorDefinition = {
       inputs: { start: '2026-11-24', days: 10, business: true },
       expect: { result: '2026-12-08' },
     },
+    { id: 'notice', inputs: { start: '2026-12-07', days: 30 }, expect: { result: '2027-01-06' } },
+    {
+      id: 'warranty',
+      inputs: { start: '2024-02-29', years: 2, days: 0 },
+      expect: { result: '2026-02-28' },
+    },
+    {
+      id: 'deadline',
+      inputs: { start: '2027-03-15', op: 'sub', weeks: 6, days: 0 },
+      expect: { result: '2027-02-01' },
+    },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-24',
+  contentUpdated: '2026-12-06',
 };

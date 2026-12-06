@@ -55,10 +55,17 @@ export const definition: CalculatorDefinition = {
         'Example 5: (−3, −1), (2, 3) → √41; Example 6: (0, 0), (8, 7) → √113 ≈ 10.63; Example 7: midpoint of (7, −2), (9, 5) is (8, 3/2)',
     },
   ],
-  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-06' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
+  version: '1.1.0',
+  changelog: [
+    {
+      version: '1.1.0',
+      date: '2026-12-06',
+      note: 'Added everyday examples, a slope, grade and angle table and how the calculator is checked.',
+    },
+    { version: '1.0.0', date: '2026-11-24', note: 'First published.' },
+  ],
   related: [
     'pythagorean',
     'linear-system',
@@ -75,7 +82,13 @@ export const definition: CalculatorDefinition = {
       expect: { distance: '√202 ≈ 14.2126704' },
     },
     { id: 'midpoint', inputs: { x1: 7, y1: -2, x2: 9, y2: 5 }, expect: { midpoint: '(8, 1.5)' } },
+    { id: 'road', inputs: { x1: 0, y1: 0, x2: 1000, y2: 60 }, expect: { slope: '3/50 = 0.06' } },
+    {
+      id: 'ramp',
+      inputs: { x1: 0, y1: 0, x2: 600, y2: 50 },
+      expect: { slope: '1/12 = 0.083333333' },
+    },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-24',
+  contentUpdated: '2026-12-06',
 };

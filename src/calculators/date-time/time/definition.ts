@@ -75,10 +75,17 @@ export const definition: CalculatorDefinition = {
         'Table 8, non-SI units accepted for use with the SI: min = 60 s, h = 3600 s, d = 86 400 s',
     },
   ],
-  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-01' },
+  review: { status: 'reviewed', reviewer: 'Sandeep Maddheshiya', date: '2026-12-06' },
   draftedWith: 'ai-assisted',
-  version: '1.0.0',
-  changelog: [{ version: '1.0.0', date: '2026-11-24', note: 'First published.' }],
+  version: '1.1.0',
+  changelog: [
+    {
+      version: '1.1.0',
+      date: '2026-12-06',
+      note: 'Added everyday examples, a time-unit table and how the calculator is checked.',
+    },
+    { version: '1.0.0', date: '2026-11-24', note: 'First published.' },
+  ],
   related: [
     'time-duration',
     'hours-worked',
@@ -99,7 +106,17 @@ export const definition: CalculatorDefinition = {
       inputs: { aD: 63, aH: 0, aM: 0, aS: 0, op: 'add', bD: 0, bH: 0, bM: 0, bS: 0 },
       expect: { minutes: 90720, result: '63 d' },
     },
+    {
+      id: 'videos',
+      inputs: { aD: 0, aH: 0, aM: 47, aS: 35, op: 'add', bD: 0, bH: 0, bM: 52, bS: 40 },
+      expect: { result: '1 h 40 min 15 s' },
+    },
+    {
+      id: 'race',
+      inputs: { aD: 0, aH: 3, aM: 52, aS: 10, op: 'sub', bD: 0, bH: 1, bM: 54, bS: 45 },
+      expect: { result: '1 h 57 min 25 s' },
+    },
   ],
   locales: ['en'],
-  contentUpdated: '2026-11-24',
+  contentUpdated: '2026-12-06',
 };
